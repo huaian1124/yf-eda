@@ -1,0 +1,29 @@
+{
+  "components": {
+    "shared": {
+      "props": {
+        "Unique ID": "shared",
+        "Device": "D",
+        "Footprint": "F",
+        "Symbol": "SY",
+        "Designator": "U1",
+        "Supplier Part": "DEMO",
+        "Manufacturer Part": "DEMO",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes"
+      },
+      "pinInfoMap": {
+        "1": {
+          "number": "1",
+          "name": "A",
+          "net": "BUS"
+        },
+        "2": {
+          "number": "2",
+          "name": "B",
+          "net": "BUS"
+        }
+      }
+    }
+  }
+}

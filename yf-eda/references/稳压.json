@@ -1,0 +1,321 @@
+{
+  "parts": {
+    "U23": {
+      "code": "C122837",
+      "query": "TPS22965DSGR",
+      "fit": true,
+      "caption": "TPS22965DSGR"
+    },
+    "C447": {
+      "code": "C109462",
+      "query": "CC0805MKX5R5BB226",
+      "fit": true,
+      "caption": "22µF"
+    },
+    "C456": {
+      "code": "C190183",
+      "query": "CC0201KRX5R6BB104",
+      "fit": true,
+      "caption": "100nF"
+    },
+    "C446": {
+      "code": "C109462",
+      "query": "CC0805MKX5R5BB226",
+      "fit": true,
+      "caption": "22µF"
+    },
+    "C439": {
+      "code": "C190183",
+      "query": "CC0201KRX5R6BB104",
+      "fit": true,
+      "caption": "100nF"
+    },
+    "R317": {
+      "code": "C106225",
+      "query": "RC0201FR-0710KL",
+      "fit": true,
+      "caption": "10k"
+    },
+    "C455": {
+      "code": "C107001",
+      "query": "CC0402JRNPO9BN221",
+      "fit": true,
+      "caption": "220pF"
+    },
+    "U9": {
+      "code": "C105263",
+      "query": "TPS74801DRCR",
+      "fit": true,
+      "caption": "TPS74801DRCR"
+    },
+    "C314": {
+      "code": "C106254",
+      "query": "CC0402KRX5R6BB105",
+      "fit": true,
+      "caption": "1µF"
+    },
+    "C342": {
+      "code": "C190183",
+      "query": "CC0201KRX5R6BB104",
+      "fit": true,
+      "caption": "100nF"
+    },
+    "C421": {
+      "code": "C109456",
+      "query": "CC0603KRX5R6BB475",
+      "fit": true,
+      "caption": "4.7µF"
+    },
+    "R243": {
+      "code": "C106225",
+      "query": "RC0201FR-0710KL",
+      "fit": true,
+      "caption": "10k"
+    },
+    "R163": {
+      "code": "C106225",
+      "query": "RC0201FR-0710KL",
+      "fit": true,
+      "caption": "10k"
+    },
+    "C539": {
+      "code": "C272853",
+      "query": "CC0201KRX7R7BB103",
+      "fit": false,
+      "caption": "10nF DNP"
+    },
+    "R166": {
+      "code": "C137991",
+      "query": "RC0402FR-073K57L",
+      "fit": true,
+      "caption": "3.57k"
+    },
+    "R164": {
+      "code": "C185452",
+      "query": "RC0402FR-071K69L",
+      "fit": true,
+      "caption": "1.69k"
+    },
+    "C315": {
+      "code": "C1952587",
+      "query": "CC0805MKX7R7BB106",
+      "fit": true,
+      "caption": "10µF"
+    },
+    "C433": {
+      "code": "C190183",
+      "query": "CC0201KRX5R6BB104",
+      "fit": true,
+      "caption": "100nF"
+    },
+    "U18": {
+      "code": "C105263",
+      "query": "TPS74801DRCR",
+      "fit": true,
+      "caption": "TPS74801DRCR"
+    },
+    "C541": {
+      "code": "C106254",
+      "query": "CC0402KRX5R6BB105",
+      "fit": true,
+      "caption": "1µF"
+    },
+    "C542": {
+      "code": "C190183",
+      "query": "CC0201KRX5R6BB104",
+      "fit": true,
+      "caption": "100nF"
+    },
+    "C543": {
+      "code": "C109456",
+      "query": "CC0603KRX5R6BB475",
+      "fit": true,
+      "caption": "4.7µF"
+    },
+    "R244": {
+      "code": "C106225",
+      "query": "RC0201FR-0710KL",
+      "fit": true,
+      "caption": "10k"
+    },
+    "R276": {
+      "code": "C106225",
+      "query": "RC0201FR-0710KL",
+      "fit": true,
+      "caption": "10k"
+    },
+    "C544": {
+      "code": "C272853",
+      "query": "CC0201KRX7R7BB103",
+      "fit": false,
+      "caption": "10nF DNP"
+    },
+    "R277": {
+      "code": "C138037",
+      "query": "RC0402FR-071K87L",
+      "fit": true,
+      "caption": "1.87k"
+    },
+    "R299": {
+      "code": "C137965",
+      "query": "RC0402FR-074K99L",
+      "fit": true,
+      "caption": "4.99k"
+    },
+    "C339": {
+      "code": "C1952587",
+      "query": "CC0805MKX7R7BB106",
+      "fit": true,
+      "caption": "10µF"
+    },
+    "C540": {
+      "code": "C190183",
+      "query": "CC0201KRX5R6BB104",
+      "fit": true,
+      "caption": "100nF"
+    },
+    "FL11": {
+      "code": "C14709",
+      "query": "BLM18PG121SN1D",
+      "fit": true,
+      "caption": "120R"
+    },
+    "FL9": {
+      "code": "C14709",
+      "query": "BLM18PG121SN1D",
+      "fit": false,
+      "caption": "120R DNP"
+    }
+  },
+  "pins": {
+    "U23.1": "VSYS_3V3",
+    "U23.2": "VSYS_3V3",
+    "U23.3": "EN_3V3IO_LDSW",
+    "U23.4": "VSYS_3V3",
+    "U23.5": "GND",
+    "U23.6": "LS2_CT",
+    "U23.7": "VSYS_IO_3V3",
+    "U23.8": "VSYS_IO_3V3",
+    "U23.9": "GND",
+    "C447.1": "VSYS_3V3",
+    "C447.2": "GND",
+    "C456.1": "VSYS_3V3",
+    "C456.2": "GND",
+    "C446.1": "VSYS_IO_3V3",
+    "C446.2": "GND",
+    "C439.1": "VSYS_IO_3V3",
+    "C439.2": "GND",
+    "R317.1": "EN_3V3IO_LDSW",
+    "R317.2": "GND",
+    "C455.1": "LS2_CT",
+    "C455.2": "GND",
+    "U9.1": "VSYS_3V3",
+    "U9.2": "VSYS_3V3",
+    "U9.3": "PG_2V5",
+    "U9.4": "VSYS_5V0",
+    "U9.5": "EN_2V5",
+    "U9.6": "GND",
+    "U9.7": "SS_2V5",
+    "U9.8": "FB_2V5",
+    "U9.9": "VDD_2V5",
+    "U9.10": "VDD_2V5",
+    "U9.11": "GND",
+    "C314.1": "VSYS_3V3",
+    "C314.2": "GND",
+    "C342.1": "VSYS_3V3",
+    "C342.2": "GND",
+    "C421.1": "VSYS_5V0",
+    "C421.2": "GND",
+    "R243.1": "VDD_2V5",
+    "R243.2": "PG_2V5",
+    "R163.1": "VSYS_IO_3V3",
+    "R163.2": "EN_2V5",
+    "C539.1": "SS_2V5",
+    "C539.2": "GND",
+    "R166.1": "VDD_2V5",
+    "R166.2": "FB_2V5",
+    "R164.1": "FB_2V5",
+    "R164.2": "GND",
+    "C315.1": "VDD_2V5",
+    "C315.2": "GND",
+    "C433.1": "VDD_2V5",
+    "C433.2": "GND",
+    "U18.1": "2V5/3V3",
+    "U18.2": "2V5/3V3",
+    "U18.3": "PG_1V1",
+    "U18.4": "VSYS_3V3",
+    "U18.5": "EN_1V1",
+    "U18.6": "GND",
+    "U18.7": "SS_1V1",
+    "U18.8": "FB_1V1",
+    "U18.9": "VDD_1V1",
+    "U18.10": "VDD_1V1",
+    "U18.11": "GND",
+    "C541.1": "2V5/3V3",
+    "C541.2": "GND",
+    "C542.1": "2V5/3V3",
+    "C542.2": "GND",
+    "C543.1": "VSYS_3V3",
+    "C543.2": "GND",
+    "R244.1": "VDD_1V1",
+    "R244.2": "PG_1V1",
+    "R276.1": "VSYS_IO_3V3",
+    "R276.2": "EN_1V1",
+    "C544.1": "SS_1V1",
+    "C544.2": "GND",
+    "R277.1": "VDD_1V1",
+    "R277.2": "FB_1V1",
+    "R299.1": "FB_1V1",
+    "R299.2": "GND",
+    "C339.1": "VDD_1V1",
+    "C339.2": "GND",
+    "C540.1": "VDD_1V1",
+    "C540.2": "GND",
+    "FL11.1": "VSYS_3V3",
+    "FL11.2": "2V5/3V3",
+    "FL9.1": "VDD_2V5",
+    "FL9.2": "2V5/3V3"
+  },
+  "ground": "GND",
+  "topology": "supply",
+  "chip": "U23",
+  "alias": {
+    "VSYS_IO_3V3": "VSYS_MCUIO_3V3"
+  },
+  "ldos": [
+    "U9",
+    "U18"
+  ],
+  "bypass": {
+    "U23.1": [
+      "C447",
+      "C456"
+    ],
+    "U23.7": [
+      "C446",
+      "C439"
+    ],
+    "U9.1": [
+      "C314",
+      "C342"
+    ],
+    "U9.4": [
+      "C421"
+    ],
+    "U9.9": [
+      "C315",
+      "C433"
+    ],
+    "U18.1": [
+      "C541",
+      "C542"
+    ],
+    "U18.4": [
+      "C543"
+    ],
+    "U18.9": [
+      "C339",
+      "C540"
+    ]
+  }
+}

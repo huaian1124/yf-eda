@@ -1,0 +1,688 @@
+{
+  "chip": "U26",
+  "parts": {
+    "U26": {
+      "code": "C43169002",
+      "query": "EMMC16G-MW28-03022",
+      "caption": "EMMC16G-MW28-03022",
+      "fit": true
+    },
+    "R325": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω",
+      "fit": true
+    },
+    "R326": {
+      "code": "C138097",
+      "query": "RC0201JR-0747KL",
+      "caption": "47k",
+      "fit": true
+    },
+    "R340": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω",
+      "fit": true
+    },
+    "R333": {
+      "code": "C138097",
+      "query": "RC0201JR-0747KL",
+      "caption": "47k",
+      "fit": true
+    },
+    "R342": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω",
+      "fit": true
+    },
+    "R335": {
+      "code": "C138097",
+      "query": "RC0201JR-0747KL",
+      "caption": "47k",
+      "fit": true
+    },
+    "R321": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω",
+      "fit": true
+    },
+    "R322": {
+      "code": "C138097",
+      "query": "RC0201JR-0747KL",
+      "caption": "47k",
+      "fit": true
+    },
+    "R323": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω",
+      "fit": true
+    },
+    "R324": {
+      "code": "C138097",
+      "query": "RC0201JR-0747KL",
+      "caption": "47k",
+      "fit": true
+    },
+    "R327": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω",
+      "fit": true
+    },
+    "R328": {
+      "code": "C138097",
+      "query": "RC0201JR-0747KL",
+      "caption": "47k",
+      "fit": true
+    },
+    "R341": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω",
+      "fit": true
+    },
+    "R334": {
+      "code": "C138097",
+      "query": "RC0201JR-0747KL",
+      "caption": "47k",
+      "fit": true
+    },
+    "R343": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω",
+      "fit": true
+    },
+    "R336": {
+      "code": "C138097",
+      "query": "RC0201JR-0747KL",
+      "caption": "47k",
+      "fit": true
+    },
+    "R304": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω",
+      "fit": true
+    },
+    "R303": {
+      "code": "C138097",
+      "query": "RC0201JR-0747KL",
+      "caption": "47k",
+      "fit": true
+    },
+    "R305": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω",
+      "fit": true
+    },
+    "R319": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω",
+      "fit": true
+    },
+    "R320": {
+      "code": "C138097",
+      "query": "RC0201JR-0747KL",
+      "caption": "47k",
+      "fit": true
+    },
+    "R41": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω",
+      "fit": true
+    },
+    "R40": {
+      "code": "C106225",
+      "query": "RC0201FR-0710KL",
+      "caption": "10k",
+      "fit": true
+    },
+    "C66": {
+      "code": "C106254",
+      "query": "CC0402KRX5R6BB105",
+      "caption": "1µF",
+      "fit": true
+    },
+    "C63": {
+      "code": "C190183",
+      "query": "CC0201KRX5R6BB104",
+      "caption": "100nF",
+      "fit": true
+    },
+    "R316": {
+      "code": "C106227",
+      "query": "RC0201FR-070RL",
+      "caption": "0Ω  1%",
+      "fit": true
+    },
+    "C462": {
+      "code": "C190183",
+      "query": "CC0201KRX5R6BB104",
+      "caption": "100nF",
+      "fit": true
+    },
+    "U24": {
+      "code": "C10425",
+      "query": "SN74LVC1G17DCKR",
+      "caption": "SN74LVC1G17DCKR",
+      "fit": true
+    }
+  },
+  "pins": {
+    "R325.1": "MMC0_DAT0",
+    "R325.2": "eMMC_DAT0",
+    "R326.1": "VSYS_IO_1V8",
+    "R326.2": "eMMC_DAT0",
+    "U26.A3": "eMMC_DAT0",
+    "R340.1": "MMC0_DAT1",
+    "R340.2": "eMMC_DAT1",
+    "R333.1": "VSYS_IO_1V8",
+    "R333.2": "eMMC_DAT1",
+    "U26.A4": "eMMC_DAT1",
+    "R342.1": "MMC0_DAT2",
+    "R342.2": "eMMC_DAT2",
+    "R335.1": "VSYS_IO_1V8",
+    "R335.2": "eMMC_DAT2",
+    "U26.A5": "eMMC_DAT2",
+    "R321.1": "MMC0_DAT3",
+    "R321.2": "eMMC_DAT3",
+    "R322.1": "VSYS_IO_1V8",
+    "R322.2": "eMMC_DAT3",
+    "U26.B2": "eMMC_DAT3",
+    "R323.1": "MMC0_DAT4",
+    "R323.2": "eMMC_DAT4",
+    "R324.1": "VSYS_IO_1V8",
+    "R324.2": "eMMC_DAT4",
+    "U26.B3": "eMMC_DAT4",
+    "R327.1": "MMC0_DAT5",
+    "R327.2": "eMMC_DAT5",
+    "R328.1": "VSYS_IO_1V8",
+    "R328.2": "eMMC_DAT5",
+    "U26.B4": "eMMC_DAT5",
+    "R341.1": "MMC0_DAT6",
+    "R341.2": "eMMC_DAT6",
+    "R334.1": "VSYS_IO_1V8",
+    "R334.2": "eMMC_DAT6",
+    "U26.B5": "eMMC_DAT6",
+    "R343.1": "MMC0_DAT7",
+    "R343.2": "eMMC_DAT7",
+    "R336.1": "VSYS_IO_1V8",
+    "R336.2": "eMMC_DAT7",
+    "U26.B6": "eMMC_DAT7",
+    "R304.1": "MMC0_CMD",
+    "R304.2": "eMMC_CMD",
+    "R303.1": "VSYS_IO_1V8",
+    "R303.2": "eMMC_CMD",
+    "U26.M5": "eMMC_CMD",
+    "R305.1": "MMC0_CLK",
+    "R305.2": "eMMC_CLK",
+    "U26.M6": "eMMC_CLK",
+    "R319.1": "$bufferOut",
+    "R319.2": "eMMC_Reset",
+    "R320.1": "VSYS_IO_1V8",
+    "R320.2": "eMMC_Reset",
+    "U26.K5": "eMMC_Reset",
+    "R41.1": "MMC0_DS",
+    "R41.2": "eMMC_DS",
+    "R40.1": "MMC0_DS",
+    "R40.2": "GND",
+    "U26.H5": "eMMC_DS",
+    "C66.1": "eMMC_VCCI",
+    "C66.2": "GND",
+    "C63.1": "eMMC_VCCI",
+    "C63.2": "GND",
+    "U26.C2": "eMMC_VCCI",
+    "U26.J10": "VSYS_IO_3V3",
+    "U26.K9": "VSYS_IO_3V3",
+    "U26.F5": "VSYS_IO_3V3",
+    "U26.E6": "VSYS_IO_3V3",
+    "U26.P3": "VSYS_IO_1V8",
+    "U26.C6": "VSYS_IO_1V8",
+    "U26.P5": "VSYS_IO_1V8",
+    "U26.M4": "VSYS_IO_1V8",
+    "U26.N4": "VSYS_IO_1V8",
+    "U26.N2": "GND",
+    "U26.P6": "GND",
+    "U26.P4": "GND",
+    "U26.C4": "GND",
+    "U26.G5": "GND",
+    "U26.E7": "GND",
+    "U26.H10": "GND",
+    "U26.K8": "GND",
+    "U26.N5": "GND",
+    "U26.A6": "GND",
+    "U26.J5": "GND",
+    "U26.A1": "",
+    "U26.A10": "",
+    "U26.A11": "",
+    "U26.A12": "",
+    "U26.A13": "",
+    "U26.A14": "",
+    "U26.A2": "",
+    "U26.A7": "",
+    "U26.A8": "",
+    "U26.A9": "",
+    "U26.B1": "",
+    "U26.B10": "",
+    "U26.B11": "",
+    "U26.B12": "",
+    "U26.B13": "",
+    "U26.B14": "",
+    "U26.B7": "",
+    "U26.B8": "",
+    "U26.B9": "",
+    "U26.C1": "",
+    "U26.C10": "",
+    "U26.C11": "",
+    "U26.C12": "",
+    "U26.C13": "",
+    "U26.C14": "",
+    "U26.C3": "",
+    "U26.C5": "",
+    "U26.C7": "",
+    "U26.C8": "",
+    "U26.C9": "",
+    "U26.D1": "",
+    "U26.D12": "",
+    "U26.D13": "",
+    "U26.D14": "",
+    "U26.D2": "",
+    "U26.D3": "",
+    "U26.D4": "",
+    "U26.E1": "",
+    "U26.E10": "",
+    "U26.E12": "",
+    "U26.E13": "",
+    "U26.E14": "",
+    "U26.E2": "",
+    "U26.E3": "",
+    "U26.E5": "",
+    "U26.E8": "",
+    "U26.E9": "",
+    "U26.F1": "",
+    "U26.F10": "",
+    "U26.F12": "",
+    "U26.F13": "",
+    "U26.F14": "",
+    "U26.F2": "",
+    "U26.F3": "",
+    "U26.G1": "",
+    "U26.G10": "",
+    "U26.G12": "",
+    "U26.G13": "",
+    "U26.G14": "",
+    "U26.G2": "",
+    "U26.G3": "",
+    "U26.H1": "",
+    "U26.H12": "",
+    "U26.H13": "",
+    "U26.H14": "",
+    "U26.H2": "",
+    "U26.H3": "",
+    "U26.J1": "",
+    "U26.J12": "",
+    "U26.J13": "",
+    "U26.J14": "",
+    "U26.J2": "",
+    "U26.J3": "",
+    "U26.K1": "",
+    "U26.K10": "",
+    "U26.K12": "",
+    "U26.K13": "",
+    "U26.K14": "",
+    "U26.K2": "",
+    "U26.K3": "",
+    "U26.K6": "",
+    "U26.K7": "",
+    "U26.L1": "",
+    "U26.L12": "",
+    "U26.L13": "",
+    "U26.L14": "",
+    "U26.L2": "",
+    "U26.L3": "",
+    "U26.M1": "",
+    "U26.M10": "",
+    "U26.M11": "",
+    "U26.M12": "",
+    "U26.M13": "",
+    "U26.M14": "",
+    "U26.M2": "",
+    "U26.M3": "",
+    "U26.M7": "",
+    "U26.M8": "",
+    "U26.M9": "",
+    "U26.N1": "",
+    "U26.N10": "",
+    "U26.N11": "",
+    "U26.N12": "",
+    "U26.N13": "",
+    "U26.N14": "",
+    "U26.N3": "",
+    "U26.N6": "",
+    "U26.N7": "",
+    "U26.N8": "",
+    "U26.N9": "",
+    "U26.P1": "",
+    "U26.P10": "",
+    "U26.P11": "",
+    "U26.P12": "",
+    "U26.P13": "",
+    "U26.P14": "",
+    "U26.P2": "",
+    "U26.P7": "",
+    "U26.P8": "",
+    "U26.P9": "",
+    "U24.1": "",
+    "U24.2": "$bufferIn",
+    "U24.3": "GND",
+    "U24.4": "$bufferOut",
+    "U24.5": "VSYS_IO_1V8",
+    "R316.1": "RESETSTATz",
+    "R316.2": "$bufferIn",
+    "C462.1": "VSYS_IO_1V8",
+    "C462.2": "GND"
+  },
+  "groups": [
+    {
+      "label": "数据",
+      "role": "data",
+      "direction": "BI",
+      "rows": [
+        {
+          "pin": "A3",
+          "net": "eMMC_DAT0",
+          "host": "",
+          "series": "R325",
+          "source": "MMC0_DAT0",
+          "pull": "R326",
+          "rail": "VSYS_IO_1V8"
+        },
+        {
+          "pin": "A4",
+          "net": "eMMC_DAT1",
+          "host": "",
+          "series": "R340",
+          "source": "MMC0_DAT1",
+          "pull": "R333",
+          "rail": "VSYS_IO_1V8"
+        },
+        {
+          "pin": "A5",
+          "net": "eMMC_DAT2",
+          "host": "",
+          "series": "R342",
+          "source": "MMC0_DAT2",
+          "pull": "R335",
+          "rail": "VSYS_IO_1V8"
+        },
+        {
+          "pin": "B2",
+          "net": "eMMC_DAT3",
+          "host": "",
+          "series": "R321",
+          "source": "MMC0_DAT3",
+          "pull": "R322",
+          "rail": "VSYS_IO_1V8"
+        },
+        {
+          "pin": "B3",
+          "net": "eMMC_DAT4",
+          "host": "",
+          "series": "R323",
+          "source": "MMC0_DAT4",
+          "pull": "R324",
+          "rail": "VSYS_IO_1V8"
+        },
+        {
+          "pin": "B4",
+          "net": "eMMC_DAT5",
+          "host": "",
+          "series": "R327",
+          "source": "MMC0_DAT5",
+          "pull": "R328",
+          "rail": "VSYS_IO_1V8"
+        },
+        {
+          "pin": "B5",
+          "net": "eMMC_DAT6",
+          "host": "",
+          "series": "R341",
+          "source": "MMC0_DAT6",
+          "pull": "R334",
+          "rail": "VSYS_IO_1V8"
+        },
+        {
+          "pin": "B6",
+          "net": "eMMC_DAT7",
+          "host": "",
+          "series": "R343",
+          "source": "MMC0_DAT7",
+          "pull": "R336",
+          "rail": "VSYS_IO_1V8"
+        }
+      ]
+    },
+    {
+      "label": "命令",
+      "role": "control",
+      "direction": "BI",
+      "rows": [
+        {
+          "pin": "M5",
+          "net": "eMMC_CMD",
+          "host": "",
+          "series": "R304",
+          "source": "MMC0_CMD",
+          "pull": "R303",
+          "rail": "VSYS_IO_1V8"
+        }
+      ]
+    },
+    {
+      "label": "时钟",
+      "role": "clock",
+      "direction": "In",
+      "rows": [
+        {
+          "pin": "M6",
+          "net": "eMMC_CLK",
+          "host": "",
+          "series": "R305",
+          "source": "MMC0_CLK"
+        }
+      ]
+    },
+    {
+      "label": "复位",
+      "role": "control",
+      "direction": "In",
+      "rows": [
+        {
+          "pin": "K5",
+          "net": "eMMC_Reset",
+          "host": "",
+          "series": "R319",
+          "source": "RESETSTATz",
+          "pull": "R320",
+          "rail": "VSYS_IO_1V8",
+          "buffer": {
+            "ref": "U24",
+            "series": "R316",
+            "cap": "C462",
+            "input": "2",
+            "output": "4",
+            "power": "5",
+            "ground": "3",
+            "unused": [
+              "1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "label": "数据选通",
+      "role": "strobe",
+      "direction": "BI",
+      "rows": [
+        {
+          "pin": "H5",
+          "net": "eMMC_DS",
+          "host": "",
+          "series": "R41",
+          "source": "MMC0_DS",
+          "sourceLoad": "R40"
+        }
+      ]
+    },
+    {
+      "label": "内部电源",
+      "role": "local",
+      "direction": "",
+      "rows": [
+        {
+          "pin": "C2",
+          "net": "eMMC_VCCI",
+          "host": "",
+          "load": "C66",
+          "parallel": "C63"
+        }
+      ]
+    },
+    {
+      "label": "VCC",
+      "role": "supply",
+      "direction": "",
+      "rows": [
+        {
+          "pin": "J10",
+          "net": "VSYS_IO_3V3",
+          "host": ""
+        },
+        {
+          "pin": "K9",
+          "net": "VSYS_IO_3V3",
+          "host": ""
+        },
+        {
+          "pin": "F5",
+          "net": "VSYS_IO_3V3",
+          "host": ""
+        },
+        {
+          "pin": "E6",
+          "net": "VSYS_IO_3V3",
+          "host": ""
+        }
+      ]
+    },
+    {
+      "label": "VCCQ",
+      "role": "supply",
+      "direction": "",
+      "rows": [
+        {
+          "pin": "P3",
+          "net": "VSYS_IO_1V8",
+          "host": ""
+        },
+        {
+          "pin": "C6",
+          "net": "VSYS_IO_1V8",
+          "host": ""
+        },
+        {
+          "pin": "P5",
+          "net": "VSYS_IO_1V8",
+          "host": ""
+        },
+        {
+          "pin": "M4",
+          "net": "VSYS_IO_1V8",
+          "host": ""
+        },
+        {
+          "pin": "N4",
+          "net": "VSYS_IO_1V8",
+          "host": ""
+        }
+      ]
+    },
+    {
+      "label": "VSS",
+      "role": "ground",
+      "direction": "",
+      "rows": [
+        {
+          "pin": "N2",
+          "net": "GND",
+          "host": ""
+        },
+        {
+          "pin": "P6",
+          "net": "GND",
+          "host": ""
+        },
+        {
+          "pin": "P4",
+          "net": "GND",
+          "host": ""
+        },
+        {
+          "pin": "C4",
+          "net": "GND",
+          "host": ""
+        },
+        {
+          "pin": "G5",
+          "net": "GND",
+          "host": ""
+        },
+        {
+          "pin": "E7",
+          "net": "GND",
+          "host": ""
+        },
+        {
+          "pin": "H10",
+          "net": "GND",
+          "host": ""
+        },
+        {
+          "pin": "K8",
+          "net": "GND",
+          "host": ""
+        },
+        {
+          "pin": "N5",
+          "net": "GND",
+          "host": ""
+        },
+        {
+          "pin": "A6",
+          "net": "GND",
+          "host": ""
+        },
+        {
+          "pin": "J5",
+          "net": "GND",
+          "host": ""
+        }
+      ]
+    }
+  ],
+  "host": "U26",
+  "title": "eMMC    /    数据、选通与复位缓冲",
+  "source": "BeagleBone AI-64    ·    B1    /    28",
+  "note": "U26 原型 EMMC16G-TB29-PZ90，采用候选件。复位信号由第 10、20、21、25 页经 R316 接入 U24。",
+  "credit": "BeagleBoard.org    /    CC BY 4.0    ·    接口重排",
+  "guide": "复位缓冲器的两侧为不同局部网。R40 在 R41 的端口侧。外部电源滤波与板卡识别 EEPROM 未展开。"
+}

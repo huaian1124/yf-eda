@@ -1,0 +1,19 @@
+{
+  "repo": "https://gitee.com/Aaaa-moli/moli-skill",
+  "author": "爱喝茉莉",
+  "commit": "e7a7d330c1367b238b54283aa3e17986113453e8",
+  "version": "1.0.0",
+  "archive": "茉莉skill.zip",
+  "blob": "df7980e07824caed2765acade77f4d4e3dd440ff",
+  "sha256": "1eb9ecedae9c70e417855e7ce02b3eb5c8bbee7a29ee84d841271b6e3013eb11",
+  "files": 597,
+  "license": "MIT · Copyright (c) 2026 Liu Junxiong",
+  "docs_sha256": "b62f390cf6dda1a2bf8ff39468e4195cf4055702c8606faf5d2632e67173eba2",
+  "vendor": {
+    "drc_triage.py": "a22640ac8c242edb681db8351e48712cc75f042b07d9b90a642e3b175acf8175",
+    "LICENSE": "d58fdee732b7005c01b0cffe9edb27307b903f759fdd4c7b1dbbc8b552d2ccb5",
+    "sch_pages.py": "c17e882233c86f307386cc5cf85cec1a42f0da8b6e5f01d782e13c8c0f300f1c",
+    "references/sources.md": "4babf219255f8d4f3bf0ad65d96217319ba75462a1fb450a4ce4cbedf626cbf2",
+    "test_sch_pages.py": "e3415358b8b956beccfb6498cc973e7a46bec122fee9a2720f5098eb35cb8561"
+  }
+}

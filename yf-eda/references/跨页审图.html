@@ -1,0 +1,70 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>yf-eda · 跨页审图</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#15344a;background:#eff3f5;font:14px/1.55 "Microsoft YaHei",sans-serif}header,nav,.bar,.tabs{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{background:#102d43;padding:14px 22px;color:white}header strong{font-size:19px;margin-right:20px}header small{margin-left:auto;color:#c1dedc}button,select,input,a{font:inherit;color:inherit;border-radius:5px;padding:7px 12px;border:1px solid #c9d7df;background:white;text-decoration:none;cursor:pointer}header button,header a{background:transparent;border-color:#537081}
+button:hover,a:hover{border-color:#009585}button[aria-pressed=true]{background:#00746e;color:white;border-color:#00746e}
+main{padding:14px;display:grid;grid-template-columns:286px minmax(0,1fr);gap:14px}aside,article,.block{background:white;border:1px solid #dbe5ea;border-radius:7px;min-width:0}aside{padding:14px;align-self:start}input,select{width:100%;margin-bottom:8px;cursor:auto}#list{max-height:calc(100vh - 292px);overflow:auto;min-height:180px}#list button{width:100%;display:block;text-align:left;border:0;border-radius:3px;padding:8px 9px;margin:2px 0;overflow-wrap:anywhere;font:13px/1.5 Consolas,monospace}#list button:not([aria-pressed=true]):hover{background:#edf8f6}small{font-size:12px;color:#526a7a}#list small{display:block;font-family:Microsoft YaHei,sans-serif;color:inherit;opacity:.9}h2,h3,p{margin:0}h2{font:700 20px/1.5 Consolas,monospace;overflow-wrap:anywhere}h3{font-size:16px}nav{padding:15px 18px 7px}.tabs{margin-left:auto}.bar{padding:3px 18px 10px}.tag{font-weight:bold;color:#006f68}#route{font:14px/1.5 Consolas,monospace;overflow-wrap:anywhere}
+#paper{display:block;width:100%;height:clamp(290px,42vh,560px);border-block:1px solid #dfebef;background:white}#paper.all{height:auto;aspect-ratio:1676/1191}#evidence{padding:12px 17px;display:grid;grid-template-columns:1fr 1fr;gap:12px}.clip{position:relative;margin-top:9px;border:1px solid #dde5e8;overflow:hidden}.clip img{display:block;width:100%}.clip span{position:absolute;background:#ffbe002c;outline:1.5px solid #c77600}.proof{display:flex;align-items:center;flex-wrap:wrap;gap:6px}.proof a,.proof button{padding:3px 8px;font-size:13px}.proof a{margin-left:auto}footer{padding:2px 18px 15px;color:#526a7a;font-size:13px}#count{display:block;margin:2px 0 7px}#map{padding:18px}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(410px,100%),1fr));gap:14px}.block{padding:16px}.block h3{color:#006b64;margin-bottom:10px}.block div{padding:9px 0;border-top:1px solid #e1e9ed}.block a{display:block;font:14px/1.55 Consolas,monospace;border:0;padding:0;overflow-wrap:anywhere}.block a:hover{text-decoration:underline}.block small{display:block}.block button{border:none;padding:2px 6px;color:#00746e;font-size:12px}#map p{margin:8px 0 16px}#hint{font-size:12px;color:#94421c;padding:2px 0 8px}#map[hidden],main[hidden]{display:none}
+@media(max-width:900px){main{grid-template-columns:1fr;padding:7px}#list{max-height:123px;min-height:0}header small{display:none}aside{padding:10px}#evidence{grid-template-columns:1fr}.tabs{margin-left:0}#paper{height:32vh}#list button{padding:4px 8px}#list small{display:inline;margin-left:8px}}
+</style>
+<header><strong>yf-eda</strong><button id="signals" aria-pressed="true">跨页追线</button><button id="overview" aria-pressed="false">整板阅读顺序</button><a href="yf-eda-跨页图册.pdf">图册 PDF ↗</a><small>BEAGLEBONE AI-64　/　B1　·　0.7.0</small></header>
+<main id="work"><aside><input id="search" aria-label="搜索网络或引脚" placeholder="搜索网名、位号或引脚"><select id="filter" aria-label="按功能页筛选"><option value="0">全部功能页</option><option value="1">02　M.2 Key E</option><option value="2">03　eMMC</option></select><small id="count"></small><div id="list"></div></aside>
+<article><nav><h2 id="title"></h2><div class="tabs"><button id="focus">定位信号</button><button id="full">整页</button><button id="index">索引页</button></div></nav>
+<div class="bar"><span id="tag" class="tag"></span><span id="route"></span></div>
+<svg id="paper" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1676 1191"><image id="sheet" width="1676" height="1191"/><g id="marker"></g></svg>
+<div id="evidence"></div><footer><div id="hint"></div>框选处为原稿中的网名及互引页码。图面高亮表示阅读位置，经过串件时网络可能改变。工程保留跨页及库料警告，仅作审图。原稿摘自 BeagleBoard.org · CC BY 4.0。</footer></article></main>
+<section id="map" hidden><h3>32 页原稿　/　按功能阅读</h3><p>每组从指定入口页开始，优先查看与上页相互引用较多的页。点击英文标题打开对应原稿。关联页依据页码标记统计，未逐网核对全板。原稿和图册链接需要完整成果目录。</p><div id="grid"></div></section>
+<script>
+const D=__DATA__,$=id=>document.getElementById(id),el=(tag,txt)=>{let n=document.createElement(tag);n.textContent=txt;return n},press=(n,b)=>n.setAttribute('aria-pressed',b)
+let cur,mode='focus'
+function view(m){
+ mode=m;for(const k of ['focus','full','index'])press($(k),m===k)
+ const r=cur,p=$('paper'),x=r.x+10.5,y=1180.5-r.y
+ $('sheet').setAttribute('href',D.images[m==='index'?0:r.local]);p.classList.toggle('all',m!=='focus')
+ const w=r.x>825?870:r.local===2?900:800,h=310
+ p.setAttribute('viewBox',m==='focus'?[Math.min(1676-w,Math.max(0,x-(r.x>825?w-220:215))),Math.max(0,Math.min(1191-h,y-h/2)),w,h].join(' '):'0 0 1676 1191')
+ const box=document.createElementNS('http://www.w3.org/2000/svg','rect')
+ const a=m==='index'?r.box:r.trace
+ for(const [k,v]of Object.entries({x:a[0],y:a[1],width:a[2],height:a[3],fill:'#ffbe00',opacity:.27,rx:3}))box.setAttribute(k,v)
+ $('marker').replaceChildren(box)
+}
+function proof(j){
+ const e=cur.evidence;$('evidence').replaceChildren()
+ for(const [i,item]of [e[0],e[j]].entries()){
+ const col=el('div',''),top=el('div','');top.className='proof'
+ top.append(el('strong',i?'对端原稿':'本端原稿'))
+ if(i&&e.length>2)e.slice(1).forEach((q,k)=>{let b=el('button',q.page);press(b,k+1===j);b.onclick=()=>proof(k+1);top.append(b)})
+ let a=el('a','第 '+item.page+' 页 ↗');a.href='AI64-B1.pdf#page='+item.page;a.target='_blank';top.append(a)
+ let fig=el('div','');fig.className='clip';let img=new Image();img.src=item.image;img.alt=item.name+' 原稿第 '+item.page+' 页';let mark=el('span','')
+ let [l,t,r,b]=item.rect;mark.style.cssText='left:'+100*l+'%;top:'+100*t+'%;width:'+100*(r-l)+'%;height:'+100*(b-t)+'%'
+ fig.append(img,mark);col.append(top,fig);$('evidence').append(col)}
+ $('hint').textContent=e.length>2?'多页复位网。第 10、21 页使用 RESETSTATZ，第 20、25、28 页使用 RESETSTATz。保留两种拼写。':''
+}
+function pick(r){
+ cur=r;$('title').textContent=r.net
+ $('route').textContent=(r.branch?'同网端点　':'')+r.path.join(r.branch?'  ·  ':'  →  ')
+ $('tag').textContent=(r.local===1?'02　M.2':'03　eMMC')+'　/　'+r.zone+'　/　'+({In:'输入',Out:'输出',BI:'双向'})[r.direction]
+ for(const b of $('list').children)press(b,b.dataset.net===r.net)
+ view(mode);proof(1)
+}
+function list(){
+ const s=$('search').value.trim().toLowerCase(),k=+$('filter').value
+ const rows=D.rows.filter(q=>(!k||q.local===k)&&[q.net,q.group,...q.path].join(' ').toLowerCase().includes(s))
+ $('count').textContent=rows.length+' / 50 个端口'+(rows.length?'':'　没有匹配项，右侧保留上次选择')
+ $('list').replaceChildren()
+ for(const r of rows){
+ let b=el('button',r.net);b.dataset.net=r.net;b.append(el('small',r.zone+'　'+r.path[0]+'　↔　原稿 '+r.evidence.slice(1).map(q=>q.page).join('、')))
+ b.onclick=()=>pick(r);$('list').append(b)}
+ if(rows.length)pick(rows.includes(cur)?cur:rows[0])
+}
+function tab(map){$('work').hidden=map;$('map').hidden=!map;press($('signals'),!map);press($('overview'),map)}
+for(const [i,g]of D.plan.entries()){
+ const card=el('section','');card.className='block';card.append(el('h3','0'+(i+1)+'　'+g.title))
+ for(const q of g.items){let d=el('div',''),a=el('a',String(q.page).padStart(2,'0')+'　'+q.title+' ↗')
+ a.href='AI64-B1.pdf#page='+q.page;a.target='_blank';d.append(a)
+ if(q.related.length)d.append(el('small','关联页　'+q.related.join('、')))
+ if([23,28].includes(q.page)){let b=el('button','进入跨页追线 →');b.onclick=()=>{$('search').value='';$('filter').value=q.page===23?1:2;tab(false);list()};d.append(b)}
+ card.append(d)}$('grid').append(card)}
+$('overview').onclick=()=>tab(true);$('signals').onclick=()=>tab(false)
+for(const k of ['focus','full','index'])$(k).onclick=()=>view(k)
+$('search').oninput=list;$('filter').onchange=list;list()
+</script></html>

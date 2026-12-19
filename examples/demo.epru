@@ -1,0 +1,15 @@
+{"type":"DOCHEAD","id":"header"}||{"docType":"SCH","uuid":"S"}|
+{"type":"META","id":"META"}||{"title":"demo","board":"virtual"}|
+{"type":"DOCHEAD","id":"header"}||{"docType":"SYMBOL","uuid":"SY"}|
+{"type":"PART","id":"A"}||{"title":"A"}|
+{"type":"PART","id":"B"}||{"title":"B"}|
+{"type":"DOCHEAD","id":"header"}||{"docType":"DEVICE","uuid":"D"}|
+{"type":"META","id":"META"}||{"attributes":{"Symbol":"SY","Footprint":"F","Add into BOM":"yes","Convert to PCB":"yes"}}|
+{"type":"DOCHEAD","id":"header"}||{"docType":"SCH_PAGE","uuid":"page2"}|
+{"type":"META","id":"META"}||{"title":"P2","schematic":"S","zIndex":2}|
+{"type":"COMPONENT","id":"x"}||{"partId":"B","attrs":{"Designator":"U1","Unique ID":"shared","Device":"D"}}|
+{"type":"ATTR","id":"n"}||{"parentId":"w","key":"NET","value":"BUS"}|
+{"type":"DOCHEAD","id":"header"}||{"docType":"SCH_PAGE","uuid":"page1"}|
+{"type":"META","id":"META"}||{"title":"P1","schematic":"S","zIndex":1}|
+{"type":"COMPONENT","id":"x"}||{"partId":"A","attrs":{"Designator":"U1","Unique ID":"shared","Device":"D"}}|
+{"type":"ATTR","id":"n"}||{"parentId":"w","key":"NET","value":"BUS"}|

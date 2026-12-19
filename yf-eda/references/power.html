@@ -1,0 +1,43 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>yf-eda · 电源追线</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef3f5;color:#13354a;font:14px/1.6 "Microsoft YaHei",sans-serif}header,nav,footer,.links{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header{padding:14px 22px;color:#fff;background:#102e44}header strong{font-size:18px;margin-right:20px}button,a{border:1px solid #c4d5df;border-radius:5px;background:#fff;color:inherit;cursor:pointer;padding:6px 12px;font:inherit;text-decoration:none}button:hover,a:hover{border-color:#00796d}header button,header a{background:transparent;border-color:#55808e}button[aria-pressed=true]{background:#00766f;color:white;border-color:#00766f}#pages{margin-left:auto}main{display:grid;grid-template-columns:265px minmax(0,1fr);gap:13px;padding:14px}aside,article{background:#fff;border:1px solid #d6e2e6;border-radius:7px;min-width:0}aside{padding:14px}h2,h3,p{margin:0}h2{font-size:17px}h3{font-size:15px;color:#006d69}small{font-size:12px}#count{color:#5a7080}#picker{margin:12px 0}#picker button{display:block;width:100%;text-align:left;margin:4px 0;border:0;line-height:1.45;overflow-wrap:anywhere;font:14px/1.55 Consolas,monospace}#picker small{display:block;font-family:"Microsoft YaHei",sans-serif;opacity:.87}#picker button:not([aria-pressed=true]):hover{background:#eff7f6}#warning{padding:10px 12px;background:#fff5e8;color:#804116;font-size:13px;border-radius:5px;margin:12px 0}#path{font:bold 16px/1.6 Consolas,monospace;overflow-wrap:anywhere;white-space:pre-wrap;flex:1;min-width:200px}nav{padding:12px 16px;border-bottom:1px solid #e1e9ed}#view{overflow:auto}svg{display:block;width:100%;height:clamp(300px,46vh,650px)}svg.zoom{width:165%;height:auto}svg.full{height:auto;aspect-ratio:1676/1191}section{border-top:1px solid #d8e3e8;background:#f9fbfc;padding:12px 16px}#details{margin-bottom:7px}#components{display:flex;gap:6px;flex-wrap:wrap}code{font:14px/1.7 Consolas,monospace;background:#e5f2f1;color:#005951;padding:2px 9px;border-radius:4px}code.dnp{color:#88420c;background:#ffeccd}footer{padding:12px 16px;font-size:13px;color:#4b6574}footer a:first-of-type{margin-left:auto}#help{line-height:1.7;color:#536d7a}
+@media(max-width:900px){main{grid-template-columns:1fr;padding:6px}#picker{display:flex;overflow:auto;margin:5px 0}#picker button{min-width:195px}#warning{margin:5px 0}aside{padding:10px}svg{min-width:840px;height:280px}svg.full{min-width:1040px}header{gap:6px;padding:10px}#pages{margin-left:0}#help{display:none}}
+</style>
+<header><strong>yf-eda</strong><button id="p0">稳压与开关</button><button id="p1">滤波与去耦</button><a id="pages" href="yf-eda-电源图册.pdf">A3 图册</a><a href="供电支路.csv">支路表</a></header>
+<main><aside><h2 id="heading"></h2><small id="count"></small><div id="picker"></div><div id="warning"></div><small id="help">选择支路可定位图中对应网络。高亮显示选中的输出及相关控制网络，未装件仍保留在原理图中。查看整页可对照相邻支路。</small></aside>
+<article><nav><div id="path"></div><button id="detail">支路</button><button id="full">整页</button><button id="zoom">放大</button><button id="mark">高亮</button></nav>
+<div id="view"><svg id="drawing" xmlns="http://www.w3.org/2000/svg"><image id="paper" width="1676" height="1191"/><path id="trace" fill="none" stroke="#ff9c00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity=".38"/></svg></div>
+<section><p id="details"></p><div id="components"></div></section>
+<footer><span>BeagleBone AI-64  ·  B1　/　原稿局部重排</span><a id="pins">逐脚核对</a><a id="zip">嘉立创工程</a><a href="规则记录.csv">规则记录</a></footer></article></main>
+<script>
+const D=__DATA__,$=id=>document.getElementById(id),active=(b,on)=>b.setAttribute('aria-pressed',on)
+let d,s,whole=false,mark=true,zoom=false
+function render(){
+ active($('full'),whole);active($('detail'),!whole);active($('mark'),mark)
+ const h=d.groups.length>3?215:406
+ active($('zoom'),zoom);$('drawing').classList.toggle('zoom',zoom)
+ $('drawing').style.aspectRatio=whole?'1676 / 1191':'1676 / '+h
+ $('drawing').classList.toggle('full',whole)
+ $('drawing').setAttribute('viewBox',whole?'0 0 1676 1191':'0 '+Math.min(1191-h,Math.max(0,1180.5-s.center-h/2))+' 1676 '+h)
+ $('trace').setAttribute('d',mark?s.wires.map(l=>{let p='';for(let i=0;i<l.length;i+=4)p+='M'+(l[i]+10.5)+' '+(1180.5-l[i+1])+'L'+(l[i+2]+10.5)+' '+(1180.5-l[i+3]);return p}).join(' '):'')
+}
+$('zoom').onclick=()=>{zoom=!zoom;render();$('view').scrollLeft=($('view').scrollWidth-$('view').clientWidth)/2}
+function select(idx){
+ s=d.groups[idx];$('path').textContent=s.path
+ for(const [i,b] of [...$('picker').children].entries())active(b,i===idx)
+ $('details').textContent=s.detail;$('components').replaceChildren()
+ for(const [i,k] of s.refs.entries()){
+ const t=document.createElement('code');t.textContent=s.parts[i];if(s.off.includes(k))t.className='dnp';$('components').append(t)}
+ render()
+}
+function page(i){
+ d=D[i];whole=false;mark=true;active($('p0'),i===0);active($('p1'),i===1)
+ $('heading').textContent=d.name;$('count').textContent=d.groups.length+' 组　·　'+d.parts+' 个器件　·　'+d.pins+' 脚'
+ $('paper').setAttribute('href',d.svg);$('picker').replaceChildren()
+ d.groups.forEach((v,n)=>{const b=document.createElement('button'),desc=document.createElement('small');b.textContent=v.title;desc.textContent=v.sub;b.append(desc);b.onclick=()=>select(n);$('picker').append(b)})
+ $('warning').textContent='原生 DRC 待复核　'+Object.entries(d.drc).map(([k,n])=>k+' × '+n).join('，')+'。请核对库料属性。'
+ $('pins').href=d.code+'.html';$('zip').href=d.code+'.zip';select(0)
+}
+$('p0').onclick=()=>page(0);$('p1').onclick=()=>page(1)
+$('full').onclick=()=>{whole=true;render()};$('detail').onclick=()=>{whole=false;render()};$('mark').onclick=()=>{mark=!mark;render()};page(0)
+</script></html>

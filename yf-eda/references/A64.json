@@ -1,0 +1,120 @@
+{
+  "topology": "microsd",
+  "chip": "MICRO_SD1",
+  "source": "OLIMEX    /    A64-OLinuXino   Rev H    ·    02",
+  "title": "OLIMEX A64",
+  "ground": "GND",
+  "supply": "$VDD",
+  "parts": {
+    "MICRO_SD1": {
+      "code": "C9900081624",
+      "query": "ST-TF-003J",
+      "caption": "ST-TF-003A REF",
+      "fit": true
+    },
+    "L2": {
+      "code": "C98308",
+      "query": "UPZ2012E-601-2R0TF",
+      "caption": "600Ω  2A",
+      "fit": true
+    },
+    "C64": {
+      "code": "C16780",
+      "query": "CL21A476MQYNNNE",
+      "caption": "47µF",
+      "fit": true
+    },
+    "R30": {
+      "code": "C60491",
+      "query": "RC0402FR-07100KL",
+      "caption": "100k",
+      "fit": true
+    },
+    "R31": {
+      "code": "C60490",
+      "query": "RC0402FR-0710KL",
+      "caption": "10k",
+      "fit": true
+    },
+    "R33": {
+      "code": "C114765",
+      "query": "RC0402FR-0722RL",
+      "caption": "22Ω",
+      "fit": true
+    },
+    "RM7": {
+      "code": "C192933",
+      "query": "YC164-JR-07100KL",
+      "caption": "4 × 100k",
+      "fit": true
+    }
+  },
+  "pins": {
+    "MICRO_SD1.G1": "GND",
+    "MICRO_SD1.G2": "GND",
+    "MICRO_SD1.6": "GND",
+    "MICRO_SD1.G4": "GND",
+    "MICRO_SD1.G3": "GND",
+    "C64.2": "GND",
+    "L2.2": "$VDD",
+    "MICRO_SD1.4": "$VDD",
+    "C64.1": "$VDD",
+    "R33.1": "$CLK",
+    "MICRO_SD1.5": "$CLK",
+    "L2.1": "+3.3V",
+    "RM7.3": "+3.3V",
+    "RM7.2": "+3.3V",
+    "RM7.4": "+3.3V",
+    "R31.2": "+3.3V",
+    "R30.2": "+3.3V",
+    "RM7.1": "+3.3V",
+    "RM7.5": "SDC0-D2",
+    "MICRO_SD1.1": "SDC0-D2",
+    "R33.2": "SDC0-CLK",
+    "R31.1": "SDC0-CMD",
+    "MICRO_SD1.3": "SDC0-CMD",
+    "MICRO_SD1.9": "SDC0-DET#",
+    "RM7.6": "SDC0-DET#",
+    "R30.1": "SDC0-D3",
+    "MICRO_SD1.2": "SDC0-D3",
+    "MICRO_SD1.8": "SDC0-D1",
+    "RM7.7": "SDC0-D1",
+    "RM7.8": "SDC0-D0",
+    "MICRO_SD1.7": "SDC0-D0"
+  },
+  "roles": {
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "4": "4",
+    "5": "5",
+    "6": "6",
+    "7": "7",
+    "8": "8",
+    "9": "9",
+    "S1": "G1",
+    "S2": "G2",
+    "S3": "G3",
+    "S4": "G4"
+  },
+  "directions": {
+    "SDC0-D2": "BI",
+    "SDC0-CLK": "In",
+    "SDC0-CMD": "BI",
+    "SDC0-DET#": "Out",
+    "SDC0-D3": "BI",
+    "SDC0-D1": "BI",
+    "SDC0-D0": "BI"
+  },
+  "hosts": {
+    "SDC0-D2": "AB9",
+    "SDC0-CLK": "AC8",
+    "SDC0-CMD": "W9",
+    "SDC0-DET#": "AB8",
+    "SDC0-D3": "AB6",
+    "SDC0-D1": "AB10",
+    "SDC0-D0": "W13"
+  },
+  "note": "RM7 为一颗四联排阻。L2 两侧和 R33 两侧分别保留独立网络。",
+  "mappingNote": "卡座 10–13 映射 G1–G4。原件 TFC-WPAPR-08，图示 ST-TF-003A。RM7 各路按原图编号标识。"
+}

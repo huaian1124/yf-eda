@@ -1,0 +1,54 @@
+{
+  "state": {
+    "page": "demo-grid",
+    "parts": [
+      {
+        "id": "part1",
+        "ref": "X1",
+        "x": 11,
+        "y": 20,
+        "pins": []
+      },
+      {
+        "id": "part2",
+        "ref": "X2",
+        "x": 15,
+        "y": 20,
+        "pins": []
+      }
+    ],
+    "wires": [],
+    "attrs": [],
+    "flags": [],
+    "texts": [],
+    "dividers": []
+  },
+  "boxes": {
+    "part1": {
+      "minX": 10,
+      "minY": 19,
+      "maxX": 12,
+      "maxY": 21
+    },
+    "part2": {
+      "minX": 14,
+      "minY": 19,
+      "maxX": 16,
+      "maxY": 21
+    }
+  },
+  "passed": false,
+  "violations": [
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "sheet": "demo-grid",
+          "primitiveId": "part1",
+          "name": "X1"
+        }
+      ]
+    }
+  ]
+}

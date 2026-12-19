@@ -1,0 +1,210 @@
+{
+  "topology": "microsd",
+  "chip": "J12",
+  "title": "AI64",
+  "source": "BeagleBone AI-64   /   B1   ·   P20",
+  "parts": {
+    "J12": {
+      "code": "C961682",
+      "query": "TF-021",
+      "caption": "TF-021  REF",
+      "fit": true
+    },
+    "R207": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω 5%",
+      "fit": true
+    },
+    "R201": {
+      "code": "C138097",
+      "query": "RC0201JR-0747KL",
+      "caption": "47k 5%",
+      "fit": true
+    },
+    "D25": {
+      "code": "C779408",
+      "query": "TPD1E1B04DPYR",
+      "caption": "TPD1E1B04",
+      "fit": true
+    },
+    "R208": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω 5%",
+      "fit": true
+    },
+    "R202": {
+      "code": "C138097",
+      "query": "RC0201JR-0747KL",
+      "caption": "47k 5%",
+      "fit": true
+    },
+    "D26": {
+      "code": "C779408",
+      "query": "TPD1E1B04DPYR",
+      "caption": "TPD1E1B04",
+      "fit": true
+    },
+    "R203": {
+      "code": "C138097",
+      "query": "RC0201JR-0747KL",
+      "caption": "47k 5%",
+      "fit": true
+    },
+    "D27": {
+      "code": "C779408",
+      "query": "TPD1E1B04DPYR",
+      "caption": "TPD1E1B04",
+      "fit": true
+    },
+    "R122": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω 5%",
+      "fit": true
+    },
+    "D23": {
+      "code": "C779408",
+      "query": "TPD1E1B04DPYR",
+      "caption": "TPD1E1B04",
+      "fit": true
+    },
+    "R198": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω 5%",
+      "fit": true
+    },
+    "R188": {
+      "code": "C138097",
+      "query": "RC0201JR-0747KL",
+      "caption": "47k 5%",
+      "fit": true
+    },
+    "D28": {
+      "code": "C779408",
+      "query": "TPD1E1B04DPYR",
+      "caption": "TPD1E1B04",
+      "fit": true
+    },
+    "R190": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω 5%",
+      "fit": true
+    },
+    "R189": {
+      "code": "C138097",
+      "query": "RC0201JR-0747KL",
+      "caption": "47k 5%",
+      "fit": true
+    },
+    "D29": {
+      "code": "C779408",
+      "query": "TPD1E1B04DPYR",
+      "caption": "TPD1E1B04",
+      "fit": true
+    },
+    "R161": {
+      "code": "C106225",
+      "query": "RC0201FR-0710KL",
+      "caption": "10k 1%",
+      "fit": true
+    },
+    "D22": {
+      "code": "C779408",
+      "query": "TPD1E1B04DPYR",
+      "caption": "TPD1E1B04",
+      "fit": true
+    },
+    "C296": {
+      "code": "C190183",
+      "query": "CC0201KRX5R6BB104",
+      "caption": "100nF",
+      "fit": true
+    }
+  },
+  "pins": {
+    "J12.1": "SD_DAT2",
+    "R207.1": "MMC1_DAT2",
+    "R207.2": "SD_DAT2",
+    "R201.1": "VDD_SD_DV",
+    "R201.2": "SD_DAT2",
+    "D25.1": "GND",
+    "D25.2": "SD_DAT2",
+    "J12.2": "SD_DAT3",
+    "R208.1": "MMC1_DAT3",
+    "R208.2": "SD_DAT3",
+    "R202.1": "VDD_SD_DV",
+    "R202.2": "SD_DAT3",
+    "D26.1": "GND",
+    "D26.2": "SD_DAT3",
+    "J12.3": "MMC1_CMD",
+    "R203.1": "VDD_SD_DV",
+    "R203.2": "MMC1_CMD",
+    "D27.1": "GND",
+    "D27.2": "MMC1_CMD",
+    "J12.5": "SD_CLK",
+    "R122.1": "MMC1_CLK",
+    "R122.2": "SD_CLK",
+    "D23.1": "GND",
+    "D23.2": "SD_CLK",
+    "J12.7": "SD_DAT0",
+    "R198.1": "MMC1_DAT0",
+    "R198.2": "SD_DAT0",
+    "R188.1": "VDD_SD_DV",
+    "R188.2": "SD_DAT0",
+    "D28.1": "GND",
+    "D28.2": "SD_DAT0",
+    "J12.8": "SD_DAT1",
+    "R190.1": "MMC1_DAT1",
+    "R190.2": "SD_DAT1",
+    "R189.1": "VDD_SD_DV",
+    "R189.2": "SD_DAT1",
+    "D29.1": "GND",
+    "D29.2": "SD_DAT1",
+    "J12.10": "MMC1_SDCD",
+    "R161.1": "VSYS_IO_3V3",
+    "R161.2": "MMC1_SDCD",
+    "D22.1": "GND",
+    "D22.2": "MMC1_SDCD",
+    "J12.4": "VDD_MMC1",
+    "J12.6": "GND",
+    "J12.9": "GND",
+    "J12.11": "GND_EARTH",
+    "J12.12": "GND_EARTH",
+    "J12.13": "GND_EARTH",
+    "J12.14": "GND_EARTH",
+    "C296.1": "VDD_MMC1",
+    "C296.2": "GND"
+  },
+  "directions": {
+    "MMC1_DAT2": "BI",
+    "MMC1_DAT3": "BI",
+    "MMC1_CMD": "BI",
+    "MMC1_CLK": "In",
+    "MMC1_DAT0": "BI",
+    "MMC1_DAT1": "BI",
+    "MMC1_SDCD": "Out"
+  },
+  "roles": {
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "5": "5",
+    "7": "7",
+    "8": "8",
+    "10": "10",
+    "4": "4",
+    "6": "6",
+    "9": "9",
+    "S1": "11",
+    "S2": "12",
+    "S3": "13",
+    "S4": "14"
+  },
+  "ground": "GND",
+  "supply": "VDD_MMC1",
+  "note": "CMD 直连，CLK 只串联 R122。卡供电取 VDD_MMC1，卡检测上拉取 VSYS_IO_3V3。"
+}

@@ -1,0 +1,675 @@
+{
+  "chip": "J4",
+  "title": "M.2 Key E    /    PCIe、SDIO 与电平转换",
+  "source": "BeagleBone AI-64    ·    B1    /    23",
+  "parts": {
+    "J4": {
+      "code": "C42432937",
+      "caption": "AS0BC27-S40BE-7H",
+      "fit": true,
+      "query": "AS0BC27-S40BE-7H"
+    },
+    "U32": {
+      "code": "C194701",
+      "caption": "TXB0108RGYR",
+      "fit": true,
+      "query": "TXB0108RGYR"
+    },
+    "U2": {
+      "code": "C154926",
+      "caption": "TXS0104ERGYR",
+      "fit": true,
+      "query": "TXS0104ERGYR"
+    },
+    "L26": {
+      "code": "C97855",
+      "caption": "90Ω  280mA",
+      "fit": true,
+      "query": "DLW21SN900HQ2L"
+    },
+    "D42": {
+      "code": "C544474",
+      "caption": "ESD122DMXR",
+      "fit": true,
+      "query": "ESD122DMXR"
+    },
+    "Q4": {
+      "code": "C919583",
+      "caption": "BSS138W",
+      "fit": true,
+      "query": "BSS138W"
+    },
+    "TP12": {
+      "code": "C238130",
+      "caption": "Test Point",
+      "fit": false,
+      "query": "C238130"
+    },
+    "TP11": {
+      "code": "C238130",
+      "caption": "Test Point",
+      "fit": false,
+      "query": "C238130"
+    },
+    "C530": {
+      "code": "C115574",
+      "caption": "100nF",
+      "fit": true,
+      "query": "C0201X5R104K100NTA"
+    },
+    "C496": {
+      "code": "C115574",
+      "caption": "100nF",
+      "fit": true,
+      "query": "C0201X5R104K100NTA"
+    },
+    "C522": {
+      "code": "C115574",
+      "caption": "100nF",
+      "fit": true,
+      "query": "C0201X5R104K100NTA"
+    },
+    "C523": {
+      "code": "C115574",
+      "caption": "100nF",
+      "fit": true,
+      "query": "C0201X5R104K100NTA"
+    },
+    "C48": {
+      "code": "C115574",
+      "caption": "100nF",
+      "fit": true,
+      "query": "C0201X5R104K100NTA"
+    },
+    "C51": {
+      "code": "C115574",
+      "caption": "100nF",
+      "fit": true,
+      "query": "C0201X5R104K100NTA"
+    },
+    "C526": {
+      "code": "C95841",
+      "caption": "10µF",
+      "fit": true,
+      "query": "CL21B106KOQNNNE"
+    },
+    "C497": {
+      "code": "C95841",
+      "caption": "10µF",
+      "fit": true,
+      "query": "CL21B106KOQNNNE"
+    },
+    "R274": {
+      "code": "C142009",
+      "caption": "33Ω",
+      "fit": true,
+      "query": "RC0201JR-0733RL"
+    },
+    "R37": {
+      "code": "C77623",
+      "caption": "DNP",
+      "fit": false,
+      "query": "RC0201FR-07100RL"
+    },
+    "R366": {
+      "code": "C106225",
+      "caption": "10k",
+      "fit": true,
+      "query": "RC0201FR-0710KL"
+    },
+    "R363": {
+      "code": "C106225",
+      "caption": "10k",
+      "fit": true,
+      "query": "RC0201FR-0710KL"
+    },
+    "R360": {
+      "code": "C106225",
+      "caption": "10k",
+      "fit": true,
+      "query": "RC0201FR-0710KL"
+    },
+    "R358": {
+      "code": "C106225",
+      "caption": "10k",
+      "fit": true,
+      "query": "RC0201FR-0710KL"
+    },
+    "R367": {
+      "code": "C106225",
+      "caption": "DNP",
+      "fit": false,
+      "query": "RC0201FR-0710KL"
+    },
+    "R364": {
+      "code": "C106225",
+      "caption": "10k",
+      "fit": true,
+      "query": "RC0201FR-0710KL"
+    },
+    "R359": {
+      "code": "C106225",
+      "caption": "10k",
+      "fit": true,
+      "query": "RC0201FR-0710KL"
+    },
+    "R5": {
+      "code": "C106225",
+      "caption": "10k",
+      "fit": true,
+      "query": "RC0201FR-0710KL"
+    },
+    "R357": {
+      "code": "C106225",
+      "caption": "10k",
+      "fit": true,
+      "query": "RC0201FR-0710KL"
+    },
+    "R332": {
+      "code": "C106225",
+      "caption": "10k",
+      "fit": true,
+      "query": "RC0201FR-0710KL"
+    },
+    "R331": {
+      "code": "C106225",
+      "caption": "10k",
+      "fit": true,
+      "query": "RC0201FR-0710KL"
+    },
+    "R36": {
+      "code": "C106225",
+      "caption": "10k",
+      "fit": true,
+      "query": "RC0201FR-0710KL"
+    },
+    "R19": {
+      "code": "C106225",
+      "caption": "DNP",
+      "fit": false,
+      "query": "RC0201FR-0710KL"
+    },
+    "R24": {
+      "code": "C106225",
+      "caption": "10k",
+      "fit": true,
+      "query": "RC0201FR-0710KL"
+    },
+    "R27": {
+      "code": "C106225",
+      "caption": "10k",
+      "fit": true,
+      "query": "RC0201FR-0710KL"
+    },
+    "R28": {
+      "code": "C106225",
+      "caption": "10k",
+      "fit": true,
+      "query": "RC0201FR-0710KL"
+    },
+    "R361": {
+      "code": "C138097",
+      "caption": "47k",
+      "fit": true,
+      "query": "RC0201JR-0747KL"
+    }
+  },
+  "pins": {
+    "J4.38": "",
+    "J4.40": "",
+    "J4.42": "",
+    "J4.44": "",
+    "J4.46": "",
+    "J4.48": "",
+    "J4.64": "",
+    "J4.66": "",
+    "J4.68": "",
+    "J4.70": "",
+    "J4.71": "",
+    "J4.73": "",
+    "U2.6": "",
+    "U2.9": "",
+    "J4.1": "GND",
+    "J4.7": "GND",
+    "J4.18": "GND",
+    "J4.33": "GND",
+    "J4.39": "GND",
+    "J4.45": "GND",
+    "J4.51": "GND",
+    "J4.57": "GND",
+    "J4.63": "GND",
+    "J4.69": "GND",
+    "J4.75": "GND",
+    "J4.76": "GND",
+    "J4.77": "GND",
+    "D42.1": "GND",
+    "C496.2": "GND",
+    "C497.2": "GND",
+    "C526.2": "GND",
+    "C530.2": "GND",
+    "Q4.2": "GND",
+    "R24.2": "GND",
+    "U32.21": "GND",
+    "U32.11": "GND",
+    "U2.7": "GND",
+    "U2.15": "GND",
+    "C51.2": "GND",
+    "C48.2": "GND",
+    "C522.2": "GND",
+    "C523.2": "GND",
+    "C526.1": "VSYS_IO_3V3",
+    "C530.1": "VSYS_IO_3V3",
+    "C496.1": "VSYS_IO_3V3",
+    "C497.1": "VSYS_IO_3V3",
+    "J4.2": "VSYS_IO_3V3",
+    "J4.4": "VSYS_IO_3V3",
+    "J4.72": "VSYS_IO_3V3",
+    "J4.74": "VSYS_IO_3V3",
+    "R5.1": "VSYS_IO_3V3",
+    "R19.1": "VSYS_IO_3V3",
+    "R27.1": "VSYS_IO_3V3",
+    "R28.1": "VSYS_IO_3V3",
+    "C523.1": "VSYS_IO_3V3",
+    "C51.1": "VSYS_IO_3V3",
+    "U32.19": "VSYS_IO_3V3",
+    "U2.14": "VSYS_IO_3V3",
+    "U32.2": "VSYS_IO_1V8",
+    "C522.1": "VSYS_IO_1V8",
+    "R357.1": "VSYS_IO_1V8",
+    "U2.1": "VSYS_IO_1V8",
+    "C48.1": "VSYS_IO_1V8",
+    "R36.2": "VSYS_IO_1V8",
+    "R332.1": "VSYS_IO_1V8",
+    "R331.1": "VSYS_IO_1V8",
+    "R366.1": "VSYS_IO_1V8",
+    "R363.1": "VSYS_IO_1V8",
+    "R360.1": "VSYS_IO_1V8",
+    "R358.1": "VSYS_IO_1V8",
+    "R367.1": "VSYS_IO_1V8",
+    "R364.1": "VSYS_IO_1V8",
+    "R361.1": "VSYS_IO_1V8",
+    "R359.1": "VSYS_IO_1V8",
+    "L26.1": "USB1_DN3_D_P",
+    "L26.4": "USB1_DN3_D_N",
+    "L26.2": "M2_USB1_DN3_D_P",
+    "D42.3": "M2_USB1_DN3_D_P",
+    "J4.3": "M2_USB1_DN3_D_P",
+    "L26.3": "M2_USB1_DN3_D_N",
+    "D42.2": "M2_USB1_DN3_D_N",
+    "J4.5": "M2_USB1_DN3_D_N",
+    "R274.1": "MMC2_CLK",
+    "R274.2": "MMC2_CLK_R",
+    "R366.2": "MMC2_CLK_R",
+    "J4.9": "MMC2_CLK_R",
+    "J4.11": "MMC2_CMD",
+    "R363.2": "MMC2_CMD",
+    "J4.13": "MMC2_DAT0",
+    "R360.2": "MMC2_DAT0",
+    "J4.15": "MMC2_DAT1",
+    "R358.2": "MMC2_DAT1",
+    "J4.17": "MMC2_DAT2",
+    "R367.2": "MMC2_DAT2",
+    "J4.19": "MMC2_DAT3",
+    "R364.2": "MMC2_DAT3",
+    "J4.21": "M.2_SDIO_WAKE#_1V8",
+    "R361.2": "M.2_SDIO_WAKE#_1V8",
+    "U2.5": "M.2_SDIO_WAKE#_1V8",
+    "J4.23": "M.2_SDIO_RESET#_1V8",
+    "R359.2": "M.2_SDIO_RESET#_1V8",
+    "Q4.3": "M.2_SDIO_RESET#_1V8",
+    "Q4.1": "Y23_M.2_SDIO_RESET#",
+    "J4.35": "PCIe1_TX0_P",
+    "J4.37": "PCIe1_TX0_N",
+    "J4.41": "PCIe1_RX0_P",
+    "J4.43": "PCIe1_RX0_N",
+    "J4.59": "PCIe1_TX1_P",
+    "J4.61": "PCIe1_TX1_N",
+    "J4.65": "PCIe1_RX1_P",
+    "J4.67": "PCIe1_RX1_N",
+    "J4.47": "PCIe1_REFCLK_P",
+    "R37.1": "PCIe1_REFCLK_P",
+    "J4.49": "PCIe1_REFCLK_N",
+    "R37.2": "PCIe1_REFCLK_N",
+    "J4.53": "W1_PCIe1_M.2_CLKREQ#",
+    "J4.55": "W2_PCIe1_M.2_WAKE#",
+    "J4.6": "M.2_LED1#",
+    "TP12.1": "M.2_LED1#",
+    "J4.16": "M.2_LED2#",
+    "TP11.1": "M.2_LED2#",
+    "J4.20": "AE21_M.2_UART_WAKE#",
+    "R5.2": "AE21_M.2_UART_WAKE#",
+    "J4.50": "M.2_SUSCLK",
+    "J4.52": "AG23_M.2_RTSz",
+    "R19.2": "AG23_M.2_RTSz",
+    "R24.1": "AG23_M.2_RTSz",
+    "J4.54": "AJ26_M.2_W_DISABLE2#",
+    "R28.2": "AJ26_M.2_W_DISABLE2#",
+    "J4.56": "AJ27_M.2_W_DISABLE1#",
+    "R27.2": "AJ27_M.2_W_DISABLE1#",
+    "U32.10": "$oe8",
+    "R357.2": "$oe8",
+    "U2.8": "$oe4",
+    "R36.1": "$oe4",
+    "U32.20": "U23_MCASP10_ACLKX",
+    "U32.1": "M.2_MCASP10_ACLKX_1.8V",
+    "J4.8": "M.2_MCASP10_ACLKX_1.8V",
+    "U32.18": "U26_MCASP10_AFSX",
+    "U32.3": "M.2_MCASP10_AFSX_1.8V",
+    "J4.10": "M.2_MCASP10_AFSX_1.8V",
+    "U32.17": "V28_MCASP10_AXR0",
+    "U32.4": "M.2_MCASP10_AXR0_1.8V",
+    "J4.12": "M.2_MCASP10_AXR0_1.8V",
+    "U32.16": "U25_MCASP10_AXR3",
+    "U32.5": "M.2_MCASP10_AXR3_1.8V",
+    "J4.14": "M.2_MCASP10_AXR3_1.8V",
+    "U32.15": "AA4_UART1_RXD",
+    "U32.6": "M.2_UART1_RXD_1.8V",
+    "J4.22": "M.2_UART1_RXD_1.8V",
+    "U32.14": "AB4_UART1_TXD",
+    "U32.7": "M.2_UART1_TXD_1.8V",
+    "J4.32": "M.2_UART1_TXD_1.8V",
+    "U32.13": "AA1_UART1_CTSn",
+    "U32.8": "M.2_UART1_CTSn_1.8V",
+    "J4.34": "M.2_UART1_CTSn_1.8V",
+    "U32.12": "AB5_UART1_RTSn",
+    "U32.9": "M.2_UART1_RTSn_1.8V",
+    "J4.36": "M.2_UART1_RTSn_1.8V",
+    "U2.13": "M.2_I2C0_SCL",
+    "U2.12": "M.2_I2C0_SDA",
+    "U2.11": "AF23_M.2_I2C_ALERT#",
+    "U2.10": "AE23_M.2_SDIO_WAKE#",
+    "U2.2": "M.2_I2C0_SCL_1V8",
+    "J4.60": "M.2_I2C0_SCL_1V8",
+    "R332.2": "M.2_I2C0_SCL_1V8",
+    "U2.3": "M.2_I2C0_SDA_1V8",
+    "J4.58": "M.2_I2C0_SDA_1V8",
+    "R331.2": "M.2_I2C0_SDA_1V8",
+    "U2.4": "M.2_I2C_ALERT#_1V8",
+    "J4.62": "M.2_I2C_ALERT#_1V8"
+  },
+  "directions": {
+    "USB1_DN3_D_P": "BI",
+    "USB1_DN3_D_N": "BI",
+    "MMC2_CMD": "BI",
+    "MMC2_DAT0": "BI",
+    "MMC2_DAT1": "BI",
+    "MMC2_DAT2": "BI",
+    "MMC2_DAT3": "BI",
+    "U23_MCASP10_ACLKX": "BI",
+    "U26_MCASP10_AFSX": "BI",
+    "V28_MCASP10_AXR0": "BI",
+    "U25_MCASP10_AXR3": "BI",
+    "M.2_I2C0_SCL": "BI",
+    "M.2_I2C0_SDA": "BI",
+    "MMC2_CLK": "In",
+    "Y23_M.2_SDIO_RESET#": "In",
+    "PCIe1_TX0_P": "In",
+    "PCIe1_TX0_N": "In",
+    "PCIe1_TX1_P": "In",
+    "PCIe1_TX1_N": "In",
+    "PCIe1_REFCLK_P": "In",
+    "PCIe1_REFCLK_N": "In",
+    "AB4_UART1_TXD": "In",
+    "AB5_UART1_RTSn": "In",
+    "M.2_SUSCLK": "In",
+    "AG23_M.2_RTSz": "In",
+    "AJ26_M.2_W_DISABLE2#": "In",
+    "AJ27_M.2_W_DISABLE1#": "In",
+    "W1_PCIe1_M.2_CLKREQ#": "Out",
+    "W2_PCIe1_M.2_WAKE#": "Out",
+    "PCIe1_RX0_P": "Out",
+    "PCIe1_RX0_N": "Out",
+    "PCIe1_RX1_P": "Out",
+    "PCIe1_RX1_N": "Out",
+    "AA4_UART1_RXD": "Out",
+    "AA1_UART1_CTSn": "Out",
+    "AE21_M.2_UART_WAKE#": "Out",
+    "AF23_M.2_I2C_ALERT#": "Out",
+    "AE23_M.2_SDIO_WAKE#": "Out"
+  },
+  "legends": {
+    "1": "GND",
+    "76": "SH1",
+    "3": "USB_D+",
+    "74": "3V3",
+    "5": "USB_D-",
+    "72": "3V3",
+    "7": "GND",
+    "70": "PEWAKE1#",
+    "9": "SDIO_CLK",
+    "68": "CLKREQ1#",
+    "11": "SDIO_CMD",
+    "66": "PERST1#",
+    "64": "RSVD",
+    "62": "ALERT#",
+    "60": "I2C_CLK",
+    "58": "I2C_DATA",
+    "21": "SDIO_WAKE#",
+    "56": "W_DISABLE1#",
+    "23": "SDIO_RESET#",
+    "54": "W_DISABLE2#",
+    "52": "PERST0#",
+    "50": "SUSCLK",
+    "48": "COEX1",
+    "46": "COEX2",
+    "33": "GND",
+    "44": "COEX3",
+    "35": "PETp0",
+    "42": "VEND3",
+    "37": "PETn0",
+    "40": "VEND2",
+    "39": "GND",
+    "38": "VEND1",
+    "41": "PERp0",
+    "36": "UART_RTS",
+    "43": "PERn0",
+    "34": "UART_CTS",
+    "45": "GND",
+    "32": "UART_TXD",
+    "47": "REFCLKp0",
+    "49": "REFCLKn0",
+    "51": "GND",
+    "53": "CLKREQ0#",
+    "55": "PEWAKE0#",
+    "22": "UART_RXD",
+    "57": "GND",
+    "59": "PETp1/RSVD",
+    "61": "PETn1/RSVD",
+    "63": "GND",
+    "65": "PERp1/RSVD",
+    "67": "PERn1/RSVD",
+    "10": "PCM_SYNC/I2S_WS",
+    "69": "GND",
+    "8": "PCM_CLK/I2S_SCK",
+    "71": "REF1P",
+    "6": "LED1#",
+    "73": "REF1N",
+    "4": "3V3",
+    "75": "GND",
+    "2": "3V3",
+    "77": "SH2",
+    "12": "PCM_IN/I2S_SD_IN",
+    "13": "SDIO_DATA0",
+    "14": "PCM_OUT/I2S_SD_OUT",
+    "15": "SDIO_DATA1",
+    "16": "LED2#",
+    "17": "SDIO_DATA2",
+    "18": "GND",
+    "19": "SDIO_DATA3",
+    "20": "UART_WAKE#"
+  },
+  "topology": "banks",
+  "ground": "GND",
+  "supply": "VSYS_IO_3V3",
+  "low": "VSYS_IO_1V8",
+  "banks": [
+    {
+      "ref": "U32",
+      "label": "I²S  /  UART",
+      "pairs": [
+        [
+          1,
+          20
+        ],
+        [
+          3,
+          18
+        ],
+        [
+          4,
+          17
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "split": [
+        4
+      ],
+      "power": [
+        2,
+        19
+      ],
+      "oe": 10,
+      "caps": [
+        "C522",
+        "C523"
+      ]
+    },
+    {
+      "ref": "U2",
+      "label": "I²C  /  唤醒",
+      "pairs": [
+        [
+          2,
+          13
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          10
+        ]
+      ],
+      "split": [],
+      "power": [
+        1,
+        14
+      ],
+      "oe": 8,
+      "caps": [
+        "C48",
+        "C51"
+      ]
+    }
+  ],
+  "usb": {
+    "filter": "L26",
+    "esd": "D42",
+    "pairs": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        3,
+        2
+      ]
+    ]
+  },
+  "sdio": [
+    9,
+    11,
+    13,
+    15,
+    17,
+    19
+  ],
+  "clock": "R274",
+  "reset": "Q4",
+  "pcie": [
+    [
+      35,
+      37
+    ],
+    [
+      41,
+      43
+    ],
+    [
+      47,
+      49
+    ],
+    [
+      59,
+      61
+    ],
+    [
+      65,
+      67
+    ]
+  ],
+  "sideband": [
+    53,
+    55
+  ],
+  "bias": "R37",
+  "feeds": [
+    {
+      "pins": [
+        2,
+        4
+      ],
+      "caps": [
+        "C526",
+        "C530"
+      ]
+    },
+    {
+      "pins": [
+        72,
+        74
+      ],
+      "caps": [
+        "C497",
+        "C496"
+      ]
+    }
+  ],
+  "leads": [
+    6,
+    16
+  ],
+  "controls": [
+    20,
+    50,
+    52,
+    54,
+    56
+  ]
+}

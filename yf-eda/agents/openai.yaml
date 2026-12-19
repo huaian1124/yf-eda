@@ -1,0 +1,4 @@
+interface:
+  display_name: "yf-eda · 原理图绘制"
+  short_description: "绘制与复核原理图，检查多页分部、引脚、端口、图面及规则差异。"
+  default_prompt: "用 $yf-eda 复绘这页原理图，按信号排版、按脚号核对、汇总同类通道差异，交付可编辑工程与核对表。"

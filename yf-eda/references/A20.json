@@ -1,0 +1,128 @@
+{
+  "topology": "microsd",
+  "chip": "SD_MMC",
+  "source": "OLIMEX    /    A20-OLinuXino-LIME2   Rev N",
+  "title": "OLIMEX A20",
+  "ground": "GND",
+  "supply": "SD_VCC",
+  "parts": {
+    "SD_MMC": {
+      "code": "C9900081624",
+      "query": "ST-TF-003J",
+      "caption": "ST-TF-003A REF",
+      "fit": true
+    },
+    "L5": {
+      "code": "C98308",
+      "query": "UPZ2012E-601-2R0TF",
+      "caption": "600Ω  2A",
+      "fit": true
+    },
+    "R41": {
+      "code": "C60491",
+      "query": "RC0402FR-07100KL",
+      "caption": "100k 1%",
+      "fit": true
+    },
+    "R42": {
+      "code": "C60490",
+      "query": "RC0402FR-0710KL",
+      "caption": "10k",
+      "fit": true
+    },
+    "R44": {
+      "code": "C60490",
+      "query": "RC0402FR-0710KL",
+      "caption": "10k",
+      "fit": true
+    },
+    "RM3": {
+      "code": "C192933",
+      "query": "YC164-JR-07100KL",
+      "caption": "4 × 100k",
+      "fit": true
+    },
+    "C122": {
+      "code": "C109462",
+      "query": "CC0805MKX5R5BB226",
+      "caption": "22µF",
+      "fit": true
+    },
+    "C124": {
+      "code": "C109462",
+      "query": "CC0805MKX5R5BB226",
+      "caption": "22µF",
+      "fit": true
+    }
+  },
+  "pins": {
+    "C124.1": "GND",
+    "C122.1": "GND",
+    "SD_MMC.6": "GND",
+    "R44.2": "GND",
+    "R42.2": "VCC",
+    "L5.1": "VCC",
+    "RM3.2": "VCC",
+    "RM3.3": "VCC",
+    "RM3.1": "VCC",
+    "R41.2": "VCC",
+    "RM3.4": "VCC",
+    "L5.2": "SD_VCC",
+    "C124.2": "SD_VCC",
+    "C122.2": "SD_VCC",
+    "SD_MMC.4": "SD_VCC",
+    "RM3.6": "SD0-D1",
+    "SD_MMC.8": "SD0-D1",
+    "RM3.7": "SD0-D0",
+    "SD_MMC.7": "SD0-D0",
+    "SD_MMC.5": "SD0-CLK",
+    "R42.1": "SD0-CMD",
+    "SD_MMC.3": "SD0-CMD",
+    "R41.1": "SD0-D3",
+    "SD_MMC.2": "SD0-D3",
+    "RM3.8": "SD0-D2",
+    "SD_MMC.1": "SD0-D2",
+    "RM3.5": "SD0-DET#",
+    "SD_MMC.9": "SD0-DET#",
+    "R44.1": "$SH",
+    "SD_MMC.G4": "$SH",
+    "SD_MMC.G1": "$SH",
+    "SD_MMC.G2": "$SH",
+    "SD_MMC.G3": "$SH"
+  },
+  "roles": {
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "4": "4",
+    "5": "5",
+    "6": "6",
+    "7": "7",
+    "8": "8",
+    "9": "9",
+    "S1": "G1",
+    "S2": "G2",
+    "S3": "G3",
+    "S4": "G4"
+  },
+  "directions": {
+    "SD0-D1": "BI",
+    "SD0-D0": "BI",
+    "SD0-CLK": "In",
+    "SD0-CMD": "BI",
+    "SD0-D3": "BI",
+    "SD0-D2": "BI",
+    "SD0-DET#": "Out"
+  },
+  "hosts": {
+    "SD0-D1": "M20",
+    "SD0-D0": "M19",
+    "SD0-CLK": "L20",
+    "SD0-CMD": "L19",
+    "SD0-D3": "K20",
+    "SD0-D2": "K19",
+    "SD0-DET#": "B6"
+  },
+  "note": "原稿 SD/MMC 记作 SD_MMC。3.3 V 对应 VCC。L5 后为 C122、C124 并联，屏蔽端经 R44 接地。",
+  "mappingNote": "卡座 10–13 映射 G1–G4。原件 TFC-WPAPR-08-LF，图示 ST-TF-003A。排阻仍为一个位号。"
+}

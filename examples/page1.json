@@ -1,0 +1,32 @@
+{
+  "embedded": [],
+  "state": {
+    "page": "page1",
+    "parts": [
+      {
+        "id": "x",
+        "ref": "U1",
+        "sub": "A",
+        "pins": [
+          {
+            "number": "1",
+            "name": "A",
+            "nc": false
+          }
+        ],
+        "bom": true,
+        "mpn": "DEMO",
+        "supplier": "DEMO",
+        "symbol": {
+          "uuid": "SY"
+        },
+        "footprint": {
+          "uuid": "F"
+        },
+        "device": {
+          "uuid": "D"
+        }
+      }
+    ]
+  }
+}

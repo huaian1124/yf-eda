@@ -1,0 +1,49 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>yf-eda · microSD 跨板审图</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#15344a;background:#eff3f5;font:14px/1.55 "Microsoft YaHei",sans-serif}header,nav,.bar,.tabs,footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{background:#112f46;padding:15px 23px;color:white;gap:17px}header strong{font-size:19px}button,a{font:inherit;color:inherit;border-radius:5px;padding:6px 12px;border:1px solid #c5d5de;background:white;text-decoration:none;cursor:pointer}header a{background:transparent;border-color:#537081}button:hover,a:hover{border-color:#00847e}button[aria-pressed=true]{background:#006e67;color:white;border-color:#006e67}
+main{padding:14px;max-width:1700px;margin:auto}article,section{background:white;border:1px solid #d9e5eb;border-radius:7px;min-width:0}section{padding:15px 18px;margin-bottom:12px}h2,h3,p{margin:0}h2{font-size:17px}h3{color:#006a65;font-size:15px}nav,.bar,footer{padding:12px 16px}nav{border-bottom:1px solid #e0ebee}#modes{margin-left:auto}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(335px,100%),1fr));gap:10px;margin-top:12px}#tips{font-size:13px;color:#54697c;margin-left:auto}.choice{padding:9px 12px;border-radius:5px;background:#f4f8fa;border:1px solid #f4f8fa;cursor:pointer;text-align:left}button.choice[aria-pressed=true]{background:#ebf7f5;color:#15344a;border-color:#00847e}.choice strong{color:#00675e}.choice div{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-size:13px;overflow-wrap:anywhere}.choice b{font-size:14px}code{font:14px Consolas,monospace}#drawing{display:block;width:100%;height:clamp(208px,32vh,365px);background:white}#drawing.rail{height:clamp(480px,60vh,760px)}#drawing.all{height:auto;aspect-ratio:1676/1191}#original{display:block;margin:auto;width:100%}#note{padding:10px 16px;background:#f7fafb}#warnings{font-size:13px;color:#8b451d;margin-right:auto}#supply{margin-left:auto}#credit{font-size:12px;padding-top:10px;color:#51697a}#views{overflow:auto}#views [hidden]{display:none}button:focus-visible,a:focus-visible{outline:3px solid #dd9300}
+@media(max-width:810px){main{padding:6px}section{padding:10px}.grid{display:flex;overflow:auto}.choice{min-width:275px}#modes,#tips,#supply{margin-left:0}#drawing.single{min-width:760px}#original{min-width:810px}#drawing.rail{height:clamp(480px,60vh,760px)}#drawing.all{min-width:960px}header{padding:10px;gap:8px}}
+</style>
+<header><strong>yf-eda</strong>microSD　/　跨板审图　·　1.0 RC<span style="flex:1"></span><a href="yf-eda-microSD.pdf">A3 图册</a><a href="逐行差异.csv">差异表</a></header>
+<main><section><div class="tabs"><h2>按功能对照</h2><div class="tabs" id="lanes"></div><span id="tips">选择板卡可切换下方图纸</span></div><div id="cards" class="grid"></div></section>
+<article><nav><h2 id="name"></h2><div id="modes" class="tabs"><button id="single">当前信号</button><button id="all">整页</button><button id="src">原稿局部</button><button id="rail">供电与屏蔽</button></div></nav>
+<div class="bar"><h3 id="path"></h3><span id="supply"></span></div>
+<div id="views"><svg id="drawing" xmlns="http://www.w3.org/2000/svg"><image id="sheet" width="1676" height="1191"/><rect id="strip" fill="#ffbd00" opacity=".25" rx="4"/></svg><img id="original" alt="原稿卡座区域"></div>
+<div id="note"></div><footer><span id="warnings"></span><a id="pin">逐脚核对</a><a id="eda">原生工程 ZIP</a></footer></article>
+<p id="credit">局部重排及中文标注　·　原图归属及许可见随包说明。卡座为映射符号，未确认实物互换。图纸用于阅读及核对，不能直接投产。</p></main>
+<script>
+const data=__BOARDS__, $=id=>document.getElementById(id), make=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e},on=(e,v)=>e.setAttribute('aria-pressed',v)
+let board=0,lane=0,mode='single'
+function show(){
+ let d=data[board],r=d.rows[lane]
+ for(const [i,b]of [...$('cards').children].entries())on(b,i===board)
+ for(const m of ['single','all','src','rail'])on($(m),mode===m)
+ $('name').textContent=d.title+'　·　'+d.parts+' 件 / '+d.pins+' 脚'
+ $('path').textContent=(r.host?'U1.'+r.host+'  ─  ':'')+r.net+(r.net===r.end?'  ─  ':'  ─  '+r.series+'  ─  '+r.end+'  ─  ')+r.pin
+ $('supply').textContent='卡供电　'+d.supply+'　/　'+d.ground
+ $('sheet').setAttribute('href',d.svg)
+ $('drawing').setAttribute('class',mode)
+ $('drawing').setAttribute('viewBox',mode==='rail'?'1070 110 605 915':mode==='single'?'30 '+(1180.5-r.y-77)+' 1090 144':'0 0 1676 1191')
+ $('strip').setAttribute('y',1173.5-r.y);$('strip').setAttribute('x',r.host?535:188);$('strip').setAttribute('width',r.host?360:714);$('strip').setAttribute('height',14)
+ $('strip').style.display=mode==='single'?'':'none'
+ $('drawing').style.display=mode==='src'?'none':'block'
+ $('original').hidden=mode!=='src';$('original').src=d.before
+ $('note').textContent=d.notes+'　旁路　'+d.bypass.join('、')
+ $('warnings').textContent='原生 DRC 待复核　'+Object.entries(d.warnings).map(([k,n])=>k+' × '+n).join('　')
+ $('pin').href=d.key+'-核对.html';$('eda').href=d.key+'-原生工程.zip'
+}
+function pick(i){
+ lane=i;mode='single';$('cards').replaceChildren()
+ for(const [n,b]of [...$('lanes').children].entries())on(b,i===n)
+ for(const [j,d]of data.entries()){
+  let r=d.rows[i],b=make('button','');b.className='choice'
+  for(const [key,v]of [[d.ref,r.pin],[r.host?'主控球位':'端口',r.host||r.net],['串联',r.series],['上拉',r.pull],['对地',r.shunt]]){
+   const line=make('div','');line.append(make(b.childElementCount?'span':'strong',key),make('code',v));b.append(line)}
+  b.onclick=()=>{board=j;show()};$('cards').append(b)
+ }
+ show()
+}
+for(const [i,r]of data[0].rows.entries()){const b=make('button',r.role);b.onclick=()=>pick(i);$('lanes').append(b)}
+for(const m of ['single','all','src','rail'])$(m).onclick=()=>{mode=m;show()}
+pick(0)
+</script></html>

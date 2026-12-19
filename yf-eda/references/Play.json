@@ -1,0 +1,192 @@
+{
+  "topology": "microsd",
+  "chip": "J1",
+  "title": "Play",
+  "source": "BeaglePlay   /   V1.0   ·   P09",
+  "parts": {
+    "J1": {
+      "code": "C9900081624",
+      "query": "ST-TF-003J",
+      "caption": "ST-TF-003J",
+      "fit": true
+    },
+    "R77": {
+      "code": "C60490",
+      "query": "RC0402FR-0710KL",
+      "caption": "10k 1%",
+      "fit": true
+    },
+    "D17": {
+      "code": "C779408",
+      "query": "TPD1E1B04DPYR",
+      "caption": "TPD1E1B04",
+      "fit": true
+    },
+    "R76": {
+      "code": "C60490",
+      "query": "RC0402FR-0710KL",
+      "caption": "10k 1%",
+      "fit": true
+    },
+    "D16": {
+      "code": "C779408",
+      "query": "TPD1E1B04DPYR",
+      "caption": "TPD1E1B04",
+      "fit": true
+    },
+    "R78": {
+      "code": "C60490",
+      "query": "RC0402FR-0710KL",
+      "caption": "10k 1%",
+      "fit": true
+    },
+    "D15": {
+      "code": "C779408",
+      "query": "TPD1E1B04DPYR",
+      "caption": "TPD1E1B04",
+      "fit": true
+    },
+    "R75": {
+      "code": "C60490",
+      "query": "RC0402FR-0710KL",
+      "caption": "10k 1%",
+      "fit": true
+    },
+    "D14": {
+      "code": "C779408",
+      "query": "TPD1E1B04DPYR",
+      "caption": "TPD1E1B04",
+      "fit": true
+    },
+    "R74": {
+      "code": "C60490",
+      "query": "RC0402FR-0710KL",
+      "caption": "10k 1%",
+      "fit": true
+    },
+    "D13": {
+      "code": "C779408",
+      "query": "TPD1E1B04DPYR",
+      "caption": "TPD1E1B04",
+      "fit": true
+    },
+    "R73": {
+      "code": "C60490",
+      "query": "RC0402FR-0710KL",
+      "caption": "10k 1%",
+      "fit": true
+    },
+    "D9": {
+      "code": "C779408",
+      "query": "TPD1E1B04DPYR",
+      "caption": "TPD1E1B04",
+      "fit": true
+    },
+    "R21": {
+      "code": "C60490",
+      "query": "RC0402FR-0710KL",
+      "caption": "10k 1%",
+      "fit": true
+    },
+    "D18": {
+      "code": "C779408",
+      "query": "TPD1E1B04DPYR",
+      "caption": "TPD1E1B04",
+      "fit": true
+    },
+    "C77": {
+      "code": "C106859",
+      "query": "CC0402MRX5R5BB475",
+      "caption": "4.7µF",
+      "fit": true
+    },
+    "C78": {
+      "code": "C190183",
+      "query": "CC0201KRX5R6BB104",
+      "caption": "100nF",
+      "fit": true
+    },
+    "C79": {
+      "code": "C190183",
+      "query": "CC0201KRX5R6BB104",
+      "caption": "100nF",
+      "fit": true
+    }
+  },
+  "pins": {
+    "J1.1": "SD_D2",
+    "R77.1": "VDD_SD",
+    "R77.2": "SD_D2",
+    "D17.1": "GND",
+    "D17.2": "SD_D2",
+    "J1.2": "SD_D3",
+    "R76.1": "VDD_SD",
+    "R76.2": "SD_D3",
+    "D16.1": "GND",
+    "D16.2": "SD_D3",
+    "J1.3": "SD_CMD",
+    "R78.1": "VDD_SD",
+    "R78.2": "SD_CMD",
+    "D15.1": "GND",
+    "D15.2": "SD_CMD",
+    "J1.5": "SD_CLK",
+    "R75.1": "VDD_SD",
+    "R75.2": "SD_CLK",
+    "D14.1": "GND",
+    "D14.2": "SD_CLK",
+    "J1.7": "SD_D0",
+    "R74.1": "VDD_SD",
+    "R74.2": "SD_D0",
+    "D13.1": "GND",
+    "D13.2": "SD_D0",
+    "J1.8": "SD_D1",
+    "R73.1": "VDD_SD",
+    "R73.2": "SD_D1",
+    "D9.1": "GND",
+    "D9.2": "SD_D1",
+    "J1.9": "SD_CD",
+    "R21.1": "VDD_3V3",
+    "R21.2": "SD_CD",
+    "D18.1": "GND",
+    "D18.2": "SD_CD",
+    "J1.4": "VDD_3V3_SD",
+    "J1.6": "GND",
+    "J1.G1": "GND",
+    "J1.G2": "GND",
+    "J1.G3": "GND",
+    "J1.G4": "GND",
+    "C77.1": "VDD_3V3_SD",
+    "C77.2": "GND",
+    "C78.1": "VDD_3V3_SD",
+    "C78.2": "GND",
+    "C79.1": "VDD_3V3_SD",
+    "C79.2": "GND"
+  },
+  "directions": {
+    "SD_D2": "BI",
+    "SD_D3": "BI",
+    "SD_CMD": "BI",
+    "SD_CLK": "In",
+    "SD_D0": "BI",
+    "SD_D1": "BI",
+    "SD_CD": "Out"
+  },
+  "roles": {
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "5": "5",
+    "7": "7",
+    "8": "8",
+    "9": "9",
+    "4": "4",
+    "6": "6",
+    "S1": "G1",
+    "S2": "G2",
+    "S3": "G3",
+    "S4": "G4"
+  },
+  "ground": "GND",
+  "supply": "VDD_3V3_SD",
+  "note": "端口取自本页卡座侧网络。保留 VDD_SD、VDD_3V3 与 VDD_3V3_SD 的区别。"
+}

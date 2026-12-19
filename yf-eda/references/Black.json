@@ -1,0 +1,202 @@
+{
+  "topology": "microsd",
+  "chip": "P10",
+  "title": "Black",
+  "source": "BeagleBone Black   /   D1   ·   P11",
+  "parts": {
+    "P10": {
+      "code": "C961682",
+      "query": "TF-021",
+      "caption": "TF-021  REF",
+      "fit": true
+    },
+    "R2": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω 5%",
+      "fit": true
+    },
+    "R150": {
+      "code": "C106225",
+      "query": "RC0201FR-0710KL",
+      "caption": "10k 1%",
+      "fit": true
+    },
+    "R13": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω 5%",
+      "fit": true
+    },
+    "R155": {
+      "code": "C106225",
+      "query": "RC0201FR-0710KL",
+      "caption": "10k 1%",
+      "fit": true
+    },
+    "R15": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω 5%",
+      "fit": true
+    },
+    "R151": {
+      "code": "C106225",
+      "query": "RC0201FR-0710KL",
+      "caption": "10k 1%",
+      "fit": true
+    },
+    "R16": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω 5%",
+      "fit": true
+    },
+    "R152": {
+      "code": "C106225",
+      "query": "RC0201FR-0710KL",
+      "caption": "10k 1%",
+      "fit": true
+    },
+    "C5": {
+      "code": "C152853",
+      "query": "0805N100J201",
+      "caption": "10pF DNI",
+      "fit": false
+    },
+    "R31": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω 5%",
+      "fit": true
+    },
+    "R153": {
+      "code": "C106225",
+      "query": "RC0201FR-0710KL",
+      "caption": "10k 1%",
+      "fit": true
+    },
+    "R32": {
+      "code": "C142009",
+      "query": "RC0201JR-0733RL",
+      "caption": "33Ω 5%",
+      "fit": true
+    },
+    "R154": {
+      "code": "C106225",
+      "query": "RC0201FR-0710KL",
+      "caption": "10k 1%",
+      "fit": true
+    },
+    "R157": {
+      "code": "C106225",
+      "query": "RC0201FR-0710KL",
+      "caption": "10k 1%",
+      "fit": true
+    },
+    "C195": {
+      "code": "C107082",
+      "query": "CC0603KRX7R9BB222",
+      "caption": "2.2nF",
+      "fit": true
+    },
+    "C196": {
+      "code": "C107082",
+      "query": "CC0603KRX7R9BB222",
+      "caption": "2.2nF",
+      "fit": true
+    },
+    "C153": {
+      "code": "C95841",
+      "query": "CL21B106KOQNNNE",
+      "caption": "10µF",
+      "fit": true
+    },
+    "C154": {
+      "code": "C190183",
+      "query": "CC0201KRX5R6BB104",
+      "caption": "100nF",
+      "fit": true
+    }
+  },
+  "pins": {
+    "P10.1": "SD_DAT2",
+    "R2.1": "MMC0_DAT2",
+    "R2.2": "SD_DAT2",
+    "R150.1": "VDD_3V3B",
+    "R150.2": "SD_DAT2",
+    "P10.2": "SD_DAT3",
+    "R13.1": "MMC0_DAT3",
+    "R13.2": "SD_DAT3",
+    "R155.1": "VDD_3V3B",
+    "R155.2": "SD_DAT3",
+    "P10.3": "SD_CMD",
+    "R15.1": "MMC0_CMD",
+    "R15.2": "SD_CMD",
+    "R151.1": "VDD_3V3B",
+    "R151.2": "SD_CMD",
+    "P10.5": "SD_CLK",
+    "R16.1": "MMC0_CLKO",
+    "R16.2": "SD_CLK",
+    "R152.1": "VDD_3V3B",
+    "R152.2": "SD_CLK",
+    "C5.1": "SD_CLK",
+    "C5.2": "DGND",
+    "P10.7": "SD_DAT0",
+    "R31.1": "MMC0_DAT0",
+    "R31.2": "SD_DAT0",
+    "R153.1": "VDD_3V3B",
+    "R153.2": "SD_DAT0",
+    "P10.8": "SD_DAT1",
+    "R32.1": "MMC0_DAT1",
+    "R32.2": "SD_DAT1",
+    "R154.1": "VDD_3V3B",
+    "R154.2": "SD_DAT1",
+    "P10.10": "MMC0_CD",
+    "R157.1": "VDD_3V3B",
+    "R157.2": "MMC0_CD",
+    "P10.4": "VDD_3V3B",
+    "P10.6": "DGND",
+    "P10.9": "DGND",
+    "C195.1": "$C195",
+    "C195.2": "DGND",
+    "P10.11": "$C195",
+    "C196.1": "$C196",
+    "C196.2": "DGND",
+    "P10.12": "$C196",
+    "P10.13": "CHASSIS",
+    "P10.14": "CHASSIS",
+    "C153.1": "VDD_3V3B",
+    "C153.2": "DGND",
+    "C154.1": "VDD_3V3B",
+    "C154.2": "DGND"
+  },
+  "directions": {
+    "MMC0_DAT2": "BI",
+    "MMC0_DAT3": "BI",
+    "MMC0_CMD": "BI",
+    "MMC0_CLKO": "In",
+    "MMC0_DAT0": "BI",
+    "MMC0_DAT1": "BI",
+    "MMC0_CD": "Out"
+  },
+  "roles": {
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "5": "5",
+    "7": "7",
+    "8": "8",
+    "10": "10",
+    "4": "4",
+    "6": "6",
+    "9": "9",
+    "S1": "11",
+    "S2": "12",
+    "S3": "13",
+    "S4": "14"
+  },
+  "ground": "DGND",
+  "supply": "VDD_3V3B",
+  "note": "C5 标为 DNI。C195 与 C196 分别接 S1 和 S2，S3 与 S4 接机壳地。"
+}

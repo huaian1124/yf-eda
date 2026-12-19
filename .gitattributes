@@ -1,0 +1,4 @@
+* text=auto eol=lf
+yf-eda/scripts/moli_vendor/** -text -whitespace
+*.png binary
+*.zip binary

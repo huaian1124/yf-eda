@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.eprj3
+*.esch2
+*.epro2
+*.epcb2
+*.epan2
+*.zip
+*.env
+.env*
+.DS_Store
+output/
+dist/

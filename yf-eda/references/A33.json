@@ -1,0 +1,120 @@
+{
+  "topology": "microsd",
+  "chip": "MICRO_SD",
+  "source": "OLIMEX    /    A33-OLinuXino   Rev C    ·    01",
+  "title": "OLIMEX A33",
+  "ground": "GND",
+  "supply": "SD_VCC",
+  "parts": {
+    "MICRO_SD": {
+      "code": "C9900081624",
+      "query": "ST-TF-003J",
+      "caption": "ST-TF-003A REF",
+      "fit": true
+    },
+    "L1": {
+      "code": "C98308",
+      "query": "UPZ2012E-601-2R0TF",
+      "caption": "600Ω  2A",
+      "fit": true
+    },
+    "C13": {
+      "code": "C16780",
+      "query": "CL21A476MQYNNNE",
+      "caption": "47µF",
+      "fit": true
+    },
+    "R9": {
+      "code": "C60491",
+      "query": "RC0402FR-07100KL",
+      "caption": "100k",
+      "fit": true
+    },
+    "R10": {
+      "code": "C60490",
+      "query": "RC0402FR-0710KL",
+      "caption": "10k",
+      "fit": true
+    },
+    "R23": {
+      "code": "C60490",
+      "query": "RC0402FR-0710KL",
+      "caption": "10k",
+      "fit": true
+    },
+    "RM1": {
+      "code": "C192933",
+      "query": "YC164-JR-07100KL",
+      "caption": "4 × 100k",
+      "fit": true
+    }
+  },
+  "pins": {
+    "C13.1": "GND",
+    "MICRO_SD.6": "GND",
+    "R23.2": "GND",
+    "R10.2": "VCC",
+    "L1.1": "VCC",
+    "RM1.7": "VCC",
+    "RM1.6": "VCC",
+    "RM1.8": "VCC",
+    "R9.2": "VCC",
+    "RM1.5": "VCC",
+    "L1.2": "SD_VCC",
+    "C13.2": "SD_VCC",
+    "MICRO_SD.4": "SD_VCC",
+    "RM1.3": "SD0-D1",
+    "MICRO_SD.8": "SD0-D1",
+    "RM1.2": "SD0-D0",
+    "MICRO_SD.7": "SD0-D0",
+    "MICRO_SD.5": "SD0-CLK",
+    "R10.1": "SD0-CMD",
+    "MICRO_SD.3": "SD0-CMD",
+    "R9.1": "SD0-D3",
+    "MICRO_SD.2": "SD0-D3",
+    "RM1.1": "SD0-D2",
+    "MICRO_SD.1": "SD0-D2",
+    "RM1.4": "SD0-DET#",
+    "MICRO_SD.9": "SD0-DET#",
+    "R23.1": "$SH",
+    "MICRO_SD.G4": "$SH",
+    "MICRO_SD.G1": "$SH",
+    "MICRO_SD.G2": "$SH",
+    "MICRO_SD.G3": "$SH"
+  },
+  "roles": {
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "4": "4",
+    "5": "5",
+    "6": "6",
+    "7": "7",
+    "8": "8",
+    "9": "9",
+    "S1": "G1",
+    "S2": "G2",
+    "S3": "G3",
+    "S4": "G4"
+  },
+  "directions": {
+    "SD0-D1": "BI",
+    "SD0-D0": "BI",
+    "SD0-CLK": "In",
+    "SD0-CMD": "BI",
+    "SD0-D3": "BI",
+    "SD0-D2": "BI",
+    "SD0-DET#": "Out"
+  },
+  "hosts": {
+    "SD0-D1": "D9",
+    "SD0-D0": "C9",
+    "SD0-CLK": "D8",
+    "SD0-CMD": "C8",
+    "SD0-D3": "D7",
+    "SD0-D2": "C7",
+    "SD0-DET#": "G14"
+  },
+  "note": "原图 3.0 V 对应板网 VCC。10–13 脚经 R23 接地。CLK 与 D3 在主控端另与 UART0 复用。",
+  "mappingNote": "卡座 10–13 映射 G1–G4。原件 TFC-WPAPR-08，图示 ST-TF-003A。RM1 各路按原稿编号标识。"
+}
