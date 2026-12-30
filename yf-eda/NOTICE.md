@@ -7,4 +7,5 @@
 - AI64.json、M2.json、eMMC.json、滤波.json、稳压.json 依据 [BeagleBone AI-64](https://github.com/beagleboard/beaglebone-ai-64) B1，© 2021–2022 BeagleBoard.org Foundation、Seeed Technology Co., Ltd。Play.json 依据 [BeaglePlay](https://github.com/beagleboard/beagleplay)，© 2023 Seeed Technology Co., Ltd、BeagleBoard.org Foundation。上述参考设计均按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 使用，节选网络、重排版面并标注中文。
 - Black.json 依据 [BeagleBone Black 原始设计与许可](https://docs.beagleboard.org/boards/beaglebone/black/)，原作者 BeagleBoard.org。microSD 局部转录与候选映射按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 共享。
 
-公开示例中的虚构器件仅用于测试。项目与所引用厂商无隶属关系，上游未审核本次改动。除上述独立授权的材料外，本次发布未另授项目原创代码的开源许可。
+公开示例中的虚构器件仅用于测试。项目与所引用厂商无隶属关系，上游未审核本次改动
+。除上述独立授权的材料外，项目原创代码采用 MIT 许可证，详见仓库根目录 LICENSE 文件。
